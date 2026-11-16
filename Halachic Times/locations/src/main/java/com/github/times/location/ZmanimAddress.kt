@@ -43,7 +43,7 @@ open class ZmanimAddress : Address, Comparable<ZmanimAddress> {
         }
         set(value) {
             field = value
-            hasElevation = true
+            hasElevation = value.isFinite()
         }
     private var hasElevation = false
     var isFavorite = false

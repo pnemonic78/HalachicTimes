@@ -233,8 +233,8 @@ open class LocationAdapter(
             val latitude = value.formatLatitude
             val longitude = value.formatLongitude
             return contains(valueText, constraint)
-                || latitude.indexOf(constraint) >= 0
-                || longitude.indexOf(constraint) >= 0
+                    || latitude.indexOf(constraint) >= 0
+                    || longitude.indexOf(constraint) >= 0
         }
 
         /**
@@ -275,7 +275,6 @@ open class LocationAdapter(
      *
      * @author Moshe Waisberg
      */
-    /*FIXME protected*/
     class LocationItem(
         /**
          * Get the source address.
@@ -319,7 +318,11 @@ open class LocationAdapter(
          * @return the coordinates.
          */
         val coordinates: CharSequence =
-            formatter.formatCoordinates(address.latitude, address.longitude, Double.NaN)
+            formatter.formatCoordinates(
+                address.latitude,
+                address.longitude,
+                if (address.hasElevation()) address.elevation else Double.NaN
+            )
 
         /**
          * Get the address id.
@@ -346,6 +349,10 @@ open class LocationAdapter(
 
         override fun toString(): String {
             return address.toString()
+        }
+
+        override fun hashCode(): Int {
+            return address.hashCode()
         }
     }
 

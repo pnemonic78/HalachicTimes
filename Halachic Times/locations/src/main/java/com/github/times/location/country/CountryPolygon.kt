@@ -90,9 +90,9 @@ class CountryPolygon(
      */
     fun containsBox(other: CountryPolygon): Boolean {
         return other.latitudeMin >= latitudeMin
-            && other.longitudeMin >= longitudeMin
-            && other.latitudeMax <= latitudeMax
-            && other.longitudeMax <= longitudeMax
+                && other.longitudeMin >= longitudeMin
+                && other.latitudeMax <= latitudeMax
+                && other.longitudeMax <= longitudeMax
     }
 
     /**
@@ -186,26 +186,30 @@ class CountryPolygon(
 
     /**
      * Find the minimum distance to any of the borders.
+     * The distance is from "degrees", and *not* a metric distance like metres.
      *
      * @param latitude  the latitude of the point.
      * @param longitude the longitude of the point.
      * @return the distance.
      */
     fun minimumDistanceToBorders(latitude: Int, longitude: Int): Double {
-        var j = npoints - 1
+        val px = longitude.toDouble()
+        val py = latitude.toDouble()
         var minimum = Double.MAX_VALUE
-        var d: Double
-        for (i in 0 until npoints) {
-            d = pointToLineDistance(
-                longitudes[j].toDouble(),
-                latitudes[j].toDouble(),
-                longitudes[i].toDouble(),
-                latitudes[i].toDouble(),
-                longitude.toDouble(),
-                latitude.toDouble()
+        val j = npoints - 1
+        var x1 = longitudes[j].toDouble()
+        var y1 = latitudes[j].toDouble()
+        for (i in 0..j) {
+            val x2 = longitudes[i].toDouble()
+            val y2 = latitudes[i].toDouble()
+            val d = pointToLineDistance(
+                x1, y1,
+                x2, y2,
+                px, py
             )
-            if (d < minimum) minimum = d
-            j = i
+            minimum = min(d, minimum)
+            x1 = x2
+            y1 = y2
         }
         return minimum
     }
@@ -285,30 +289,41 @@ class CountryPolygon(
         }
 
         /**
-         * Calculate the distance from a point to a line.
+         * Calculate the distance from a point to a line segment.
          *
-         * @param ax X coordinate of a point on the line.
-         * @param ay Y coordinate of a point on the line.
-         * @param bx X coordinate of another point on the line.
-         * @param by Y coordinate of another point on the line.
-         * @param px X coordinate of the point, not on the line.
-         * @param py Y coordinate of the point, not on the line.
+         * @param ax X-coordinate of the starting point of the line segment.
+         * @param ay Y-coordinate of the starting point of the line segment.
+         * @param bx X-coordinate of the ending point of the line segment.
+         * @param by Y-coordinate of the ending point of the line segment.
+         * @param px X-coordinate of the point, not on the line.
+         * @param py Y-coordinate of the point, not on the line.
          * @return the distance.
-         * @see [Distance
-         * from a point to a line](http://en.wikipedia.org/wiki/Distance_from_a_point_to_a_line)
+         * @see [Distance from a point to a line](http://en.wikipedia.org/wiki/Distance_from_a_point_to_a_line)
+         * @see [Shortest distance between a point and a line segment](https://stackoverflow.com/questions/849211/shortest-distance-between-a-point-and-a-line-segment)
          */
         fun pointToLineDistance(
-            ax: Double,
-            ay: Double,
-            bx: Double,
-            by: Double,
-            px: Double,
-            py: Double
+            ax: Double, ay: Double,
+            bx: Double, by: Double,
+            px: Double, py: Double
         ): Double {
-            val dxAB = bx - ax
-            val dyAB = by - ay
-            val normalLength = hypot(dxAB, dyAB)
-            return abs(((px - ax) * dyAB) - ((py - ay) * dxAB)) / normalLength
+            val wx = px - ax
+            val wy = py - ay
+            if ((ax == bx) && (ay == by)) {
+                return hypot(wx, wy)
+            }
+            val vx = bx - ax
+            val vy = by - ay
+            val lengthSquared = vx * vx + vy * vy
+
+            // Project p onto the line and clamp t to [0.0, 1.0]
+            val t = ((wx * vx + wy * vy) / lengthSquared).coerceIn(0.0, 1.0)
+
+            // Find the closest point on the segment
+            val closestX = ax + t * vx
+            val closestY = ay + t * vy
+
+            // Return the Euclidean distance from p to the closest point
+            return hypot(px - closestX, py - closestY)
         }
 
         fun toFixedPoint(degrees: Double): Double {

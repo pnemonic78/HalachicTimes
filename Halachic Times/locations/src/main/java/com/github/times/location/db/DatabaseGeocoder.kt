@@ -22,6 +22,7 @@ import android.database.Cursor
 import android.database.sqlite.SQLiteException
 import android.location.Address
 import android.location.Location
+import android.location.Location.distanceBetween
 import android.os.Bundle
 import android.provider.BaseColumns
 import com.github.database.CursorFilter
@@ -33,6 +34,7 @@ import com.github.times.location.LocationException
 import com.github.times.location.ZmanimAddress
 import com.github.times.location.ZmanimLocation
 import com.github.times.location.ZmanimLocationListener.Companion.EXTRA_LOCATION
+import com.github.times.location.country.CountriesGeocoder
 import com.github.times.location.country.Country
 import com.github.times.location.provider.LocationContract
 import com.github.times.location.provider.LocationContract.AddressColumns
@@ -44,6 +46,7 @@ import java.io.IOException
 import java.util.Locale
 import kotlin.math.min
 import timber.log.Timber
+import kotlin.math.abs
 
 /**
  * A class for handling geocoding and reverse geocoding. This geocoder uses the
@@ -59,6 +62,8 @@ class DatabaseGeocoder(
 ) : GeocoderBase(locale), Closeable {
 
     private val updateDebounce = mutableMapOf<Long, Long>()
+
+    private val geocoderCountries: CountriesGeocoder = CountriesGeocoder(context, locale)
 
     /**
      * Close database resources.
@@ -269,12 +274,15 @@ class DatabaseGeocoder(
         }
         val latitude: Double
         val longitude: Double
+        var elevation: Double = Double.NaN
+        if (address.hasElevation()) elevation = address.elevation
         if (location == null) {
             latitude = address.latitude
             longitude = address.longitude
         } else {
             latitude = location.latitude
             longitude = location.longitude
+            if (location.hasAltitude()) elevation = location.altitude
         }
         val now = System.currentTimeMillis()
         val id = address.id
@@ -321,6 +329,60 @@ class DatabaseGeocoder(
             Timber.e(e, "Error inserting address at $latitude,$longitude: ${e.message}")
         }
         updateDebounce[id] = now
+
+        if (elevation.isFinite()) {
+            var elevated = getElevation(latitude, longitude)
+            val distance = FloatArray(1)
+
+            // Is there already an elevation for the location?
+            if (elevated != null && elevated.hasAltitude() && elevated is ZmanimLocation && elevated.id > 0) {
+                distanceBetween(
+                    latitude,
+                    longitude,
+                    elevated.latitude,
+                    elevated.longitude,
+                    distance
+                )
+                if (distance[0] <= SAME_STREET) {
+                    elevated.time = System.currentTimeMillis()
+                    elevated.altitude = elevation
+                    insertOrUpdateElevation(elevated)
+                    return
+                }
+            }
+
+            // Is there a city with an elevation for the location?
+            val cities = geocoderCountries.cities
+            var distanceMin = SAME_HOOD
+            var candidateCity: City? = null
+            for (city in cities) {
+                distanceBetween(
+                    latitude,
+                    longitude,
+                    city.latitude,
+                    city.longitude,
+                    distance
+                )
+                if (distance[0] <= distanceMin) {
+                    candidateCity = city
+                    distanceMin = distance[0]
+                }
+            }
+            if (candidateCity != null) {
+                val delta = abs(elevation - candidateCity.elevation)
+                // Not enough height difference?
+                if (delta <= SAME_HEIGHT) {
+                    return
+                }
+            }
+            elevated = ZmanimLocation(DB_PROVIDER).apply {
+                this.time = location?.time ?: System.currentTimeMillis()
+                this.latitude = latitude
+                this.longitude = longitude
+                this.altitude = elevation
+            }
+            insertOrUpdateElevation(elevated)
+        }
     }
 
     /**
@@ -352,12 +414,13 @@ class DatabaseGeocoder(
                     if (filter != null && !filter.accept(cursor)) {
                         continue
                     }
-                    val location = ZmanimLocation(DB_PROVIDER)
-                    location.id = cursor.getLong(INDEX_ELEVATION_ID)
-                    location.latitude = cursor.getDouble(INDEX_ELEVATION_LATITUDE)
-                    location.longitude = cursor.getDouble(INDEX_ELEVATION_LONGITUDE)
-                    location.altitude = cursor.getDouble(INDEX_ELEVATION_ELEVATION)
-                    location.time = cursor.getLong(INDEX_ELEVATION_TIMESTAMP)
+                    val location = ZmanimLocation(DB_PROVIDER).apply {
+                        id = cursor.getLong(INDEX_ELEVATION_ID)
+                        latitude = cursor.getDouble(INDEX_ELEVATION_LATITUDE)
+                        longitude = cursor.getDouble(INDEX_ELEVATION_LONGITUDE)
+                        altitude = cursor.getDouble(INDEX_ELEVATION_ELEVATION)
+                        time = cursor.getLong(INDEX_ELEVATION_TIMESTAMP)
+                    }
                     locations.add(location)
                 } while (cursor.moveToNext())
             }
@@ -653,5 +716,7 @@ class DatabaseGeocoder(
 
         /** Prevent too many updates within timeout time.*/
         private const val TIMEOUT_DEBOUNCE = 300L
+
+        private const val SAME_HEIGHT = 20.0
     }
 }

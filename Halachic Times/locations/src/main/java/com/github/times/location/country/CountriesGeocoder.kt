@@ -180,14 +180,14 @@ class CountriesGeocoder(
         var distanceToBorder: Double
         var distanceMin = Double.MAX_VALUE
         var found = -1
-        val countriesSize = borders.size
+        val bordersSize = borders.size
         var country: CountryPolygon?
         val matches = IntArray(MAX_COUNTRIES_OVERLAP)
         var matchesCount = 0
         val fixedPointLatitude = CountryPolygon.toFixedPointInt(latitude)
         val fixedPointLongitude = CountryPolygon.toFixedPointInt(longitude)
         var c = 0
-        while (c < countriesSize && matchesCount < MAX_COUNTRIES_OVERLAP) {
+        while (c < bordersSize && matchesCount < MAX_COUNTRIES_OVERLAP) {
             country = borders[c]
             if (country.containsBox(fixedPointLatitude, fixedPointLongitude)) {
                 matches[matchesCount++] = c
@@ -196,10 +196,12 @@ class CountriesGeocoder(
         }
         if (matchesCount == 0) {
             // Find the nearest border.
-            for (i in 0 until countriesSize) {
+            for (i in 0 until bordersSize) {
                 country = borders[i]
-                distanceToBorder =
-                    country.minimumDistanceToBorders(fixedPointLatitude, fixedPointLongitude)
+                distanceToBorder = country.minimumDistanceToBorders(
+                    fixedPointLatitude,
+                    fixedPointLongitude
+                )
                 if (distanceToBorder < distanceMin) {
                     distanceMin = distanceToBorder
                     found = i
@@ -215,13 +217,11 @@ class CountriesGeocoder(
             for (m in 1 until matchesCount) {
                 matchCountryIndex = matches[m]
                 other = borders[matchCountryIndex]
-                if (country != null) {
-                    if (country.containsBox(other).isTrue) {
-                        country = other
-                        found = matchCountryIndex
-                    } else if (found < 0 && other.containsBox(country)) {
-                        found = matches[0]
-                    }
+                if (country!!.containsBox(other)) {
+                    country = other
+                    found = matchCountryIndex
+                } else if (found < 0 && other.containsBox(country)) {
+                    found = matches[0]
                 }
             }
 

@@ -35,21 +35,17 @@ class AddressWorker(context: Context, params: WorkerParameters) : Worker(context
         val location = data.getLocation(DATA_LOCATION) ?: return Result.failure()
         val app = applicationContext as LocationApplication<*, *, *>
         val provider = app.addresses
+        val persist = data.getBoolean(DATA_PERSIST, PERSIST_DEFAULT)
+        val force = data.getBoolean(DATA_FORCE, FORCE_DEFAULT)
+        location.extras = (location.extras ?: Bundle()).apply {
+            putBoolean(EXTRA_FORCE, force)
+            putBoolean(EXTRA_PERSIST, persist)
+        }
 
         when (action) {
-            ACTION_ADDRESS -> {
-                val force = data.getBoolean(DATA_FORCE, FORCE_DEFAULT)
-                val persist = data.getBoolean(DATA_PERSIST, PERSIST_DEFAULT)
-                location.extras = (location.extras ?: Bundle()).apply {
-                    putBoolean(EXTRA_FORCE, force)
-                    putBoolean(EXTRA_PERSIST, persist)
-                }
-                provider.findNearestAddress(location, this)
-            }
+            ACTION_ADDRESS -> provider.findNearestAddress(location, this)
 
-            ACTION_ELEVATION -> {
-                provider.findElevation(location, this)
-            }
+            ACTION_ELEVATION -> provider.findElevation(location, this)
         }
         return Result.success()
     }
@@ -64,7 +60,7 @@ class AddressWorker(context: Context, params: WorkerParameters) : Worker(context
             addr = address
         } else {
             addr = ZmanimAddress(address)
-            if (location.hasAltitude()) {
+            if (location.hasAltitude() && !addr.hasElevation()) {
                 addr.elevation = location.altitude
             }
         }
@@ -125,9 +121,10 @@ class AddressWorker(context: Context, params: WorkerParameters) : Worker(context
             WorkManager.getInstance(context).enqueue(workRequest)
         }
 
-        fun enqueueElevation(context: Context, location: Location) {
+        fun enqueueElevation(context: Context, location: Location, persist: Boolean = true) {
             val data = Data.Builder()
                 .putString(DATA_ACTION, ACTION_ELEVATION)
+                .putBoolean(DATA_PERSIST, persist)
                 .putLocation(DATA_LOCATION, location)
 
             val workRequest = OneTimeWorkRequest.Builder(AddressWorker::class.java)

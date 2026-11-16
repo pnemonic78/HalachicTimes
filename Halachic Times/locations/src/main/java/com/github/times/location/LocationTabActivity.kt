@@ -302,6 +302,9 @@ abstract class LocationTabActivity<P : ThemePreferences> : InsetsActivity(),
         if (location != null) {
             intent.putExtra(AddLocationActivity.EXTRA_LATITUDE, location.latitude)
                 .putExtra(AddLocationActivity.EXTRA_LONGITUDE, location.longitude)
+            if (location.hasAltitude()) {
+                intent.putExtra(AddLocationActivity.EXTRA_ELEVATION, location.altitude)
+            }
         }
         startActivityForResult(intent, REQUEST_ADD)
     }

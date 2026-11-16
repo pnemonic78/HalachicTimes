@@ -21,12 +21,14 @@ import com.github.times.BaseTests
 import com.github.times.location.bing.BingGeocoder
 import com.github.times.location.bing.BingResponse
 import com.github.times.location.country.CountriesGeocoder
+import com.github.times.location.country.Country
 import com.github.times.location.geonames.GeoNamesGeocoder
 import com.github.times.location.google.GoogleGeocoder
 import java.util.Locale
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -484,6 +486,31 @@ class GeocoderTestCase : BaseTests() {
         assertEquals(HOLIEST_LONGITUDE, city.longitude, 0.1)
         assertEquals("IL", city.countryCode)
         assertEquals("Asia/Jerusalem", city.timeZone.id)
+    }
+
+    /**
+     * Test countries geocoder - somewhere in the Indian Ocean.
+     */
+    @Test
+    fun testCountries_IndianOcean() {
+        val geocoder = CountriesGeocoder(context)
+        var country: Country? = null
+        assertNull(country)
+
+        // nearest is South Africa
+        country = geocoder.findCountry(-32.0,35.0)
+        assertNotNull(country!!)
+        assertEquals("ZA", country.countryCode)
+
+        // nearest is Mozambique
+        country = geocoder.findCountry(-28.0,37.0)
+        assertNotNull(country!!)
+        assertEquals("MZ", country.countryCode)
+
+        // nearest is Madagascar
+        country = geocoder.findCountry(-28.0,41.0)
+        assertNotNull(country!!)
+        assertEquals("MG", country.countryCode)
     }
 
     companion object {

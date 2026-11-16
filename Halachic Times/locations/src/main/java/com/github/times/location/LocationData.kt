@@ -40,17 +40,31 @@ object LocationData {
         }
         data.putDouble(key + DATA_LATITUDE, location.latitude)
         data.putDouble(key + DATA_LONGITUDE, location.longitude)
-        data.putDouble(key + DATA_ALTITUDE, location.altitude)
-        data.putFloat(key + DATA_SPEED, location.speed)
-        data.putFloat(key + DATA_BEARING, location.bearing)
-        data.putFloat(key + DATA_ACCURACY, location.accuracy)
+        if (location.hasAltitude()) {
+            data.putDouble(key + DATA_ALTITUDE, location.altitude)
+        }
+        if (location.hasSpeed()) {
+            data.putFloat(key + DATA_SPEED, location.speed)
+        }
+        if (location.hasBearing()) {
+            data.putFloat(key + DATA_BEARING, location.bearing)
+        }
+        if (location.hasAccuracy()) {
+            data.putFloat(key + DATA_ACCURACY, location.accuracy)
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            data.putFloat(key + DATA_VERTICAL_ACCURACY_METERS, location.verticalAccuracyMeters)
-            data.putFloat(
-                key + DATA_SPEED_ACCURACY_METERSPERSECOND,
-                location.speedAccuracyMetersPerSecond
-            )
-            data.putFloat(key + DATA_BEARING_ACCURACY_DEGREES, location.bearingAccuracyDegrees)
+            if (location.hasVerticalAccuracy()) {
+                data.putFloat(key + DATA_VERTICAL_ACCURACY_METERS, location.verticalAccuracyMeters)
+            }
+            if (location.hasSpeedAccuracy()) {
+                data.putFloat(
+                    key + DATA_SPEED_ACCURACY_METERSPERSECOND,
+                    location.speedAccuracyMetersPerSecond
+                )
+            }
+            if (location.hasBearingAccuracy()) {
+                data.putFloat(key + DATA_BEARING_ACCURACY_DEGREES, location.bearingAccuracyDegrees)
+            }
         }
     }
 
@@ -75,21 +89,36 @@ object LocationData {
                 Double.NaN
             )
         }
-        location.latitude = data.getDouble(key + DATA_LATITUDE, Double.NaN)
-        location.longitude = data.getDouble(key + DATA_LONGITUDE, Double.NaN)
-        location.altitude = data.getDouble(key + DATA_ALTITUDE, Double.NaN)
-        location.speed = data.getFloat(key + DATA_SPEED, Float.NaN)
-        location.bearing = data.getFloat(key + DATA_BEARING, Float.NaN)
-        location.accuracy = data.getFloat(key + DATA_ACCURACY, Float.NaN)
+        val accuracy = data.getFloat(key + DATA_ACCURACY, Float.NaN)
+        if (accuracy.isFinite()) location.accuracy = accuracy
+        val altitude = data.getDouble(key + DATA_ALTITUDE, Double.NaN)
+        if (altitude.isFinite()) location.altitude = altitude
+        val bearing = data.getFloat(key + DATA_BEARING, Float.NaN)
+        if (bearing.isFinite()) location.bearing = bearing
+        val latitude = data.getDouble(key + DATA_LATITUDE, Double.NaN)
+        if (latitude.isFinite()) location.latitude = latitude
+        val longitude = data.getDouble(key + DATA_LONGITUDE, Double.NaN)
+        if (longitude.isFinite()) location.longitude = longitude
+        val speed = data.getFloat(key + DATA_SPEED, Float.NaN)
+        if (speed.isFinite()) location.speed = speed
+
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            location.verticalAccuracyMeters =
+            val verticalAccuracyMeters =
                 data.getFloat(key + DATA_VERTICAL_ACCURACY_METERS, Float.NaN)
-            location.speedAccuracyMetersPerSecond = data.getFloat(
+            if (verticalAccuracyMeters.isFinite())
+                location.verticalAccuracyMeters = verticalAccuracyMeters
+
+            val speedAccuracyMetersPerSecond = data.getFloat(
                 key + DATA_SPEED_ACCURACY_METERSPERSECOND,
                 Float.NaN
             )
-            location.bearingAccuracyDegrees =
+            if (speedAccuracyMetersPerSecond.isFinite())
+                location.speedAccuracyMetersPerSecond = speedAccuracyMetersPerSecond
+
+            val bearingAccuracyDegrees =
                 data.getFloat(key + DATA_BEARING_ACCURACY_DEGREES, Float.NaN)
+            if (bearingAccuracyDegrees.isFinite())
+                location.bearingAccuracyDegrees = bearingAccuracyDegrees
         }
         keysToRemove.add(key + DATA_ACCURACY)
         keysToRemove.add(key + DATA_ALTITUDE)

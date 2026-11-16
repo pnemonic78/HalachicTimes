@@ -147,7 +147,7 @@ abstract class LocatedActivity<P : ThemePreferences> : InsetsActivity(),
     }
 
     override fun onLocationChanged(location: Location) {
-        Timber.v("onLocationChanged %s <= %s", location, addressLocation)
+        Timber.v("onLocationChanged %s -> %s", addressLocation, location)
         if (compare(addressLocation, location) != 0) {
             address = null
         }

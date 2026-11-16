@@ -234,7 +234,7 @@ class CountryCanvas() : JComponent() {
             var countryInfoPath = PathCountryInfo
             var shapesPath = PathShapesLow
             if (args.isEmpty()) {
-                println("Country code required")
+                System.err.println("Country code required")
                 exitProcess(1)
             }
             val countryCode = args[0]

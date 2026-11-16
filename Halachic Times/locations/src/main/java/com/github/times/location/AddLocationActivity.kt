@@ -30,6 +30,7 @@ import android.widget.NumberPicker
 import android.widget.Spinner
 import android.widget.TextView
 import android.widget.ViewSwitcher
+import androidx.lifecycle.lifecycleScope
 import com.github.app.InsetsActivity
 import com.github.app.SimpleThemeCallbacks
 import com.github.app.ThemeCallbacks
@@ -43,10 +44,14 @@ import com.github.times.location.country.Country
 import com.github.times.location.databinding.LocationAddBinding
 import com.github.times.location.text.LatitudeInputFilter
 import com.github.times.location.text.LongitudeInputFilter
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import java.text.NumberFormat
 import java.util.Locale
 import kotlin.math.abs
 import kotlin.math.floor
+import kotlin.time.Duration.Companion.seconds
 
 /**
  * Add a location by specifying its coordinates.
@@ -72,12 +77,13 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
     private lateinit var longitudeSecondsEdit: NumberPicker
     private lateinit var longitudeMillisecondsEdit: EditText
     private lateinit var longitudeDirection: Spinner
+    private lateinit var elevationEdit: EditText
     private lateinit var addressView: TextView
 
-    private val locations: LocationsProvider by lazy {
+    private val locationsProvider: LocationsProvider by lazy {
         (application as LocationApplication<*, *, *>).locations
     }
-    private val addresses: AddressProvider by lazy {
+    private val addressProvider: AddressProvider by lazy {
         (application as LocationApplication<*, *, *>).addresses
     }
     private var location: Location = Location(GeocoderBase.USER_PROVIDER)
@@ -85,9 +91,10 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
     private var locationForConvert: Location? = null
     private var shouldFinish = false
     private var progressDialog: ProgressDialog? = null
+    private var addressJob: Job? = null
 
     /**
-     * Formatter for for displaying the current value.
+     * Formatter for displaying the current value.
      */
     private val formatter: NumberPicker.Formatter
     private var coordsFormatSpinnerSelectedFirst = false
@@ -132,6 +139,9 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             if (args.containsKey(EXTRA_LONGITUDE)) {
                 location.longitude = args.getDouble(EXTRA_LONGITUDE)
             }
+            if (args.containsKey(EXTRA_ELEVATION)) {
+                location.altitude = args.getDouble(EXTRA_ELEVATION)
+            }
         }
         this.location = location
         setDecimalTexts(
@@ -146,6 +156,11 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             longitudeDecimalEdit,
             longitudeDirection
         )
+        if (location.hasAltitude()) {
+            elevationEdit.setText(location.altitude.toString())
+        } else {
+            elevationEdit.text = null
+        }
     }
 
     override fun onPreCreate() {
@@ -219,18 +234,19 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             RangeInputFilter(MILLISECONDS_MIN, MILLISECONDS_MAX)
         )
         longitudeDirection = binding.longitude.longitudeDirection
+        elevationEdit = binding.elevationDecimalEdit
         addressView = binding.address
         updateNumberPickers()
     }
 
     override fun onStart() {
         super.onStart()
-        locations.start(this)
+        locationsProvider.start(this)
     }
 
     override fun onStop() {
         super.onStop()
-        locations.stop(this)
+        locationsProvider.stop(this)
         hideProgress()
     }
 
@@ -267,8 +283,8 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             }
 
             R.id.menu_location_show -> {
-                if (saveLocation(location, coordsFormatSpinner.selectedItemPosition)) {
-                    fetchAddress(location, persist = false)
+                if (saveToLocation(location, coordsFormatSpinner.selectedItemPosition)) {
+                    fetchAddress(location)
                 }
                 true
             }
@@ -277,9 +293,10 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
         }
     }
 
-    private fun saveLocation(location: Location, coordsFormat: Int): Boolean {
+    private fun saveToLocation(location: Location, coordsFormat: Int): Boolean {
         var latitude: Double
         var longitude: Double
+
         val latitudeDegrees = latitudeDegreesEdit.value
         val longitudeDegrees = longitudeDegreesEdit.value
         if (coordsFormat == FORMAT_DECIMAL) {
@@ -310,54 +327,113 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             )
         }
         latitude = abs(latitude) *
-            if (latitudeDirection.selectedItemPosition == POSITION_POSITIVE) DIRECTION_NORTH
-            else DIRECTION_SOUTH
+                if (latitudeDirection.selectedItemPosition == POSITION_POSITIVE)
+                    DIRECTION_NORTH
+                else
+                    DIRECTION_SOUTH
         if (latitude < ZmanimLocation.LATITUDE_MIN || latitude > ZmanimLocation.LATITUDE_MAX) {
             return false
         }
         longitude = abs(longitude) *
-            if (longitudeDirection.selectedItemPosition == POSITION_POSITIVE) DIRECTION_EAST
-            else DIRECTION_WEST
+                if (longitudeDirection.selectedItemPosition == POSITION_POSITIVE)
+                    DIRECTION_EAST
+                else
+                    DIRECTION_WEST
         if (longitude < ZmanimLocation.LONGITUDE_MIN || longitude > ZmanimLocation.LONGITUDE_MAX) {
             return false
         }
         location.latitude = latitude
         location.longitude = longitude
+        location.altitude = 0.0
+
+        try {
+            val elevationString = elevationEdit.text.toString()
+            if (elevationString.isEmpty()) {
+                location.removeAltitude()
+            } else {
+                location.altitude = elevationString.toDouble()
+            }
+        } catch (_: NumberFormatException) {
+            location.removeAltitude()
+        }
+
         return true
     }
 
-    private fun fetchAddress(
-        location: Location,
-        persist: Boolean,
-        force: Boolean = false
-    ) {
+    private fun fetchAddress(location: Location, force: Boolean = false) {
         addressView.setText(R.string.location_unknown)
-        locations.findAddress(location, persist, force)
+        progressDialog?.setMessage(getText(R.string.location_unknown))
+        addressProvider.findAddress(location, false, force)
     }
 
     override fun onAddressChanged(location: Location, address: ZmanimAddress) {
+        if (isFinishing) return
         val locationOld = this.location
         if (location.latitude != locationOld.latitude || location.longitude != locationOld.longitude) {
             return
         }
-        this.address = address
-        runOnUiThread {
-            addressView.text = address.formatted
+
+        // Ignore addresses that are less accurate.
+        val addressOld = this.address
+        if (addressOld != null &&
+            distanceBetween(location, addressOld) < distanceBetween(location, address)
+        ) {
+            return
         }
-        if (shouldFinish && isNear(location, address)) {
-            Intent().apply {
-                put(EXTRA_LOCATION, location)
-                put(EXTRA_ADDRESS, address)
-                setResult(RESULT_OK, this)
+        this.address = address
+        addressJob?.cancel()
+
+        val dialog = progressDialog
+        runOnUiThread {
+            val addressFormatted = address.formatted
+            addressView.text = addressFormatted
+
+            if (dialog != null && dialog.isShowing) {
+                dialog.setMessage(addressFormatted)
             }
-            hideProgress()
-            finish()
+        }
+        if (shouldFinish) {
+            if (isNear(location, address)) {
+                shouldFinish = false
+                saveAddress(location, address)
+            } else {
+                // Start timer in case no other addresses found.
+                addressJob = lifecycleScope.launch {
+                    delay(10.seconds)
+                    if (addressJob?.isCancelled.isTrue) return@launch
+                    if (dialog != null && dialog.isShowing) {
+                        shouldFinish = false
+                        dialog.dismiss()
+                        saveAddress(location, address)
+                    }
+                }
+            }
         }
     }
 
-    override fun onElevationChanged(location: Location) = Unit
+    private fun saveAddress(location: Location, address: ZmanimAddress) {
+        addressProvider.insertOrUpdateAddress(location, address)
 
-    override fun onLocationChanged(location: Location) = Unit
+        Intent().apply {
+            put(EXTRA_LOCATION, location)
+            put(EXTRA_ADDRESS, address)
+            setResult(RESULT_OK, this)
+        }
+        hideProgress()
+        finish()
+    }
+
+    override fun onElevationChanged(location: Location) {
+        if (location.hasAltitude() && elevationEdit.text.isEmpty()) {
+            runOnUiThread { elevationEdit.setText(location.altitude.toString()) }
+        }
+    }
+
+    override fun onLocationChanged(location: Location) {
+        if (location.hasAltitude() && elevationEdit.text.isEmpty()) {
+            runOnUiThread { elevationEdit.setText(location.altitude.toString()) }
+        }
+    }
 
     @Deprecated("Deprecated in Java", ReplaceWith("Unit"))
     override fun onStatusChanged(provider: String, status: Int, extras: Bundle) = Unit
@@ -385,7 +461,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             locationForConvert = Location(location)
             this.locationForConvert = locationForConvert
         }
-        if (saveLocation(locationForConvert, FORMAT_DECIMAL)) {
+        if (saveToLocation(locationForConvert, FORMAT_DECIMAL)) {
             setSexagesimalTexts(
                 locationForConvert.latitude,
                 latitudeDegreesEdit,
@@ -439,7 +515,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             locationForConvert = Location(location)
             this.locationForConvert = locationForConvert
         }
-        if (saveLocation(locationForConvert, FORMAT_SEXAGESIMAL)) {
+        if (saveToLocation(locationForConvert, FORMAT_SEXAGESIMAL)) {
             setDecimalTexts(
                 locationForConvert.latitude,
                 latitudeDegreesEdit,
@@ -500,7 +576,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
     }
 
     private fun addLocation() {
-        if (saveLocation(location, coordsFormatSpinner.selectedItemPosition)) {
+        if (saveToLocation(location, coordsFormatSpinner.selectedItemPosition)) {
             showProgress()
             Intent().apply {
                 put(EXTRA_LOCATION, location)
@@ -508,7 +584,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             }
             shouldFinish = true
             // force fetch from remote even if cached in db.
-            fetchAddress(location, persist = true, force = true)
+            fetchAddress(location, force = true)
         }
     }
 
@@ -519,6 +595,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
             setCancelable(true)
             setMessage(getText(R.string.location_unknown))
             show()
+            setOnDismissListener { shouldFinish = false }
         }
     }
 
@@ -543,6 +620,11 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
          * The location's longitude parameter.
          */
         const val EXTRA_LONGITUDE = "longitude"
+
+        /**
+         * The location's elevation parameter.
+         */
+        const val EXTRA_ELEVATION = "elevation"
 
         /**
          * The address result.

@@ -25,13 +25,6 @@ class CountryGeometry(
         pathVertices = setVertices(vertices)
     }
 
-    constructor(geometry: Geometry) : this(
-        path = geometry.toPolygon(),
-        boundary = geometry.boundary.toPolygon(),
-        centroid = (geometry.centroid.toPoint2D()).toPoint(),
-        area = geometry.area
-    )
-
     fun scale(scaleX: Double, scaleY: Double): CountryGeometry {
         return CountryGeometry(
             path = Polygon(
@@ -91,7 +84,7 @@ class CountryGeometry(
         var farIndex: Int
         var farDist: Double
 
-        for (v in 0 until vertexCount) {
+        repeat(vertexCount) {
             angleEnd = angleStart + sweepAngle
             angleRange = angleStart.rangeUntil(angleEnd)
             farDist = 0.0

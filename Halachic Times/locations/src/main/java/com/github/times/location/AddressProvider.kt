@@ -23,6 +23,7 @@ import android.location.Location.distanceBetween
 import android.os.Build
 import com.github.database.CursorFilter
 import com.github.lang.isTrue
+import com.github.times.location.AddressWorker.Companion.enqueueAddress
 import com.github.times.location.GeocoderBase.Companion.SAME_CITY
 import com.github.times.location.GeocoderBase.Companion.SAME_PLANET
 import com.github.times.location.GeocoderBase.Companion.SAME_PLATEAU
@@ -36,8 +37,8 @@ import com.github.times.location.db.DatabaseGeocoder
 import com.github.times.location.geonames.GeoNamesGeocoder
 import com.github.times.location.google.GoogleGeocoder
 import com.github.util.getDefaultLocale
-import java.util.Locale
 import timber.log.Timber
+import java.util.Locale
 
 /**
  * Address provider.<br/>
@@ -126,6 +127,9 @@ class AddressProvider(
         addresses = findNearestAddress(location, geocoderDatabase)
         best = findBestAddress(location, addresses, SAME_PLATEAU)
         if (best != null) {
+            if (best is ZmanimAddress && !best.hasElevation()) {
+                populateElevations(listOf(best))
+            }
             notifyAddressFound(listener, location, best)
         }
         var bestPlateau = best
@@ -334,7 +338,9 @@ class AddressProvider(
      * @return the list of addresses.
      */
     fun queryAddresses(filter: CursorFilter?): List<ZmanimAddress> {
-        return geocoderDatabase.queryAddresses(filter)
+        val addresses = geocoderDatabase.queryAddresses(filter)
+        populateElevations(addresses)
+        return addresses
     }
 
     /**
@@ -349,11 +355,11 @@ class AddressProvider(
             return null
         }
         val latitude = location.latitude
-        if (latitude < LATITUDE_MIN || latitude > LATITUDE_MAX) {
+        if (latitude !in LATITUDE_MIN..LATITUDE_MAX) {
             return null
         }
         val longitude = location.longitude
-        if (longitude < LONGITUDE_MIN || longitude > LONGITUDE_MAX) {
+        if (longitude !in LONGITUDE_MIN..LONGITUDE_MAX) {
             return null
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
@@ -513,6 +519,57 @@ class AddressProvider(
     fun deleteAddress(address: ZmanimAddress): Boolean {
         return geocoderDatabase.deleteAddress(address)
     }
+
+    private fun populateElevations(addresses: List<ZmanimAddress>) {
+        val cities = this.cities
+        val elevated = geocoderDatabase.queryElevations(null)
+        val distance = FloatArray(1)
+
+        for (address in addresses) {
+            var distanceMin = SAME_PLATEAU
+            var candidateCity: City? = null
+            for (city in cities) {
+                distanceBetween(
+                    address.latitude,
+                    address.longitude,
+                    city.latitude,
+                    city.longitude,
+                    distance
+                )
+                if (distance[0] < distanceMin) {
+                    candidateCity = city
+                    distanceMin = distance[0]
+                }
+            }
+            if (candidateCity != null) {
+                address.elevation = candidateCity.elevation
+            }
+
+            var candidateLocation: Location? = null
+            for (e in elevated) {
+                distanceBetween(
+                    address.latitude,
+                    address.longitude,
+                    e.latitude,
+                    e.longitude,
+                    distance
+                )
+                if (distance[0] < distanceMin) {
+                    candidateLocation = e
+                    distanceMin = distance[0]
+                }
+            }
+            if (candidateLocation != null) {
+                address.elevation = candidateLocation.altitude
+            }
+        }
+    }
+
+    fun findAddress(
+        location: Location,
+        persist: Boolean = true,
+        force: Boolean = false
+    ) = enqueueAddress(context, location, persist, force)
 
     companion object {
         private const val LATITUDE_MIN = ZmanimLocation.LATITUDE_MIN

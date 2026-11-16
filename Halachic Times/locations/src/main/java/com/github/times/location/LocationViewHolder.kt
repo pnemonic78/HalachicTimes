@@ -32,7 +32,7 @@ class LocationViewHolder(
     binding: LocationBinding,
     fieldId: Int,
     private val itemListener: LocationItemListener?
-) : ArrayViewHolder<LocationItem>(binding.root, fieldId), View.OnClickListener {
+) : ArrayViewHolder<LocationItem>(binding.root, fieldId) {
 
     private val cityName: TextView = binding.title
     private val coordinates: TextView = binding.coordinates
@@ -42,8 +42,18 @@ class LocationViewHolder(
         private set
 
     init {
-        itemView.setOnClickListener(this)
-        favorite.setOnClickListener(this)
+        itemView.setOnClickListener {
+            val item = this.item
+            if (item != null) {
+                itemListener?.onItemClick(item)
+            }
+        }
+        favorite.setOnClickListener {
+            val item = this.item
+            if (item != null) {
+                itemListener?.onFavoriteClick(item, favorite.isChecked)
+            }
+        }
     }
 
     override fun bind(item: LocationItem?) {
@@ -56,18 +66,6 @@ class LocationViewHolder(
             cityName.text = ""
             coordinates.text = ""
             favorite.isChecked = false
-        }
-    }
-
-    override fun onClick(view: View) {
-        val item = this.item
-        val listener = itemListener
-        if ((listener != null) && (item != null)) {
-            if (view === favorite) {
-                listener.onFavoriteClick(item, favorite.isChecked)
-            } else {
-                listener.onItemClick(item)
-            }
         }
     }
 }

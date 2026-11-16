@@ -77,7 +77,7 @@ class LocationContentProvider : ContentProvider() {
         val id: String?
         when (uriMatcher.match(uri)) {
             CODE_ADDRESSES -> cursor = db.query(
-                LocationOpenHelper.TABLE_ADDRESSES,
+                TABLE_ADDRESSES,
                 projection,
                 selectionCriteria,
                 selectionArgs,
@@ -90,7 +90,7 @@ class LocationContentProvider : ContentProvider() {
                 id = uri.lastPathSegment
                 selectionCriteria = DatabaseUtils.concatenateWhere(selectionCriteria, BaseColumns._ID + "=" + id)
                 cursor = db.query(
-                    LocationOpenHelper.TABLE_ADDRESSES,
+                    TABLE_ADDRESSES,
                     projection,
                     selectionCriteria,
                     selectionArgs,

@@ -1,20 +1,31 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
 plugins {
     application
+    id("org.jetbrains.kotlin.jvm")
     alias(alibs.plugins.kotlin.serialization)
 }
 
-application {
-    java {
-        sourceCompatibility = BuildVersions.jvm
-        targetCompatibility = BuildVersions.jvm
+java {
+    sourceCompatibility = BuildVersions.jvm
+    targetCompatibility = BuildVersions.jvm
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(JvmTarget.fromTarget(BuildVersions.jvm.toString()))
     }
 
     sourceSets {
-        main {
-            resources.srcDir("res")
+        getByName("main") {
+            kotlin {
+                srcDir("src/main/java")
+            }
         }
     }
+}
 
+application {
     mainClass.set("com.github.geonames.JewishCities")
 }
 

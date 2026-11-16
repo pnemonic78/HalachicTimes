@@ -37,6 +37,7 @@
     <string name="coords_format_label" translatable="false">@string/coords_format_title</string>
     <string name="latitude_label" translatable="false">@string/latitude</string>
     <string name="longitude_label" translatable="false">@string/longitude</string>
+    <string name="elevation_label" translatable="false">@string/coords_elevation_title</string>
     <string name="address_label">Address</string>
     <string name="degrees_symbol" translatable="false">°</string>
     <string name="minutes_symbol" translatable="false">\'</string>
