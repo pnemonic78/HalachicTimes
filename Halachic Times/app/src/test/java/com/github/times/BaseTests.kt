@@ -12,7 +12,7 @@ import org.robolectric.shadows.ShadowInstrumentation
 import java.util.Locale
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [23, 36], shadows = [ShadowDateFormat::class])
+@Config(sdk = [24, 36], shadows = [ShadowDateFormat::class])
 abstract class BaseTests {
 
     protected val context: Context = ShadowInstrumentation.getInstrumentation().context

@@ -13,7 +13,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowInstrumentation
 
 @RunWith(RobolectricTestRunner::class)
-@Config(manifest = Config.NONE)
+@Config(sdk = [24, 36], manifest = Config.NONE)
 abstract class BaseTests {
 
     protected val context: Context = ShadowInstrumentation.getInstrumentation().context
