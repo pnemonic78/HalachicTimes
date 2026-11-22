@@ -355,355 +355,355 @@
         <item>ZW</item>
     </string-array>
     <integer-array name="vertices_count" translatable="false">
-        <item>9</item>
-        <item>15</item>
-        <item>16</item>
-        <item>10</item>
-        <item>7</item>
-        <item>11</item>
-        <item>14</item>
-        <item>7</item>
-        <item>15</item>
-        <item>9</item>
-        <item>16</item>
-        <item>10</item>
-        <item>5</item>
-        <item>4</item>
         <item>8</item>
-        <item>15</item>
-        <item>15</item>
-        <item>15</item>
+        <item>14</item>
+        <item>16</item>
+        <item>9</item>
         <item>6</item>
-        <item>15</item>
         <item>11</item>
-        <item>16</item>
-        <item>16</item>
-        <item>8</item>
-        <item>16</item>
-        <item>15</item>
-        <item>10</item>
-        <item>10</item>
-        <item>10</item>
-        <item>16</item>
-        <item>10</item>
+        <item>13</item>
         <item>7</item>
-        <item>9</item>
-        <item>4</item>
-        <item>14</item>
-        <item>5</item>
-        <item>14</item>
-        <item>5</item>
         <item>14</item>
         <item>9</item>
-        <item>5</item>
-        <item>13</item>
-        <item>10</item>
-        <item>7</item>
-        <item>7</item>
-        <item>10</item>
-        <item>11</item>
-        <item>10</item>
-        <item>8</item>
-        <item>11</item>
-        <item>8</item>
         <item>16</item>
-        <item>16</item>
-        <item>16</item>
-        <item>16</item>
-        <item>14</item>
-        <item>15</item>
-        <item>12</item>
-        <item>5</item>
-        <item>5</item>
-        <item>5</item>
-        <item>15</item>
-        <item>8</item>
-        <item>11</item>
-        <item>10</item>
-        <item>6</item>
-        <item>13</item>
-        <item>11</item>
-        <item>8</item>
-        <item>11</item>
-        <item>16</item>
-        <item>13</item>
-        <item>13</item>
-        <item>9</item>
-        <item>10</item>
-        <item>16</item>
-        <item>8</item>
-        <item>16</item>
-        <item>13</item>
-        <item>9</item>
-        <item>15</item>
-        <item>11</item>
-        <item>10</item>
-        <item>9</item>
-        <item>12</item>
-        <item>16</item>
-        <item>12</item>
-        <item>13</item>
-        <item>15</item>
-        <item>10</item>
-        <item>13</item>
-        <item>8</item>
-        <item>9</item>
         <item>10</item>
         <item>4</item>
-        <item>10</item>
+        <item>3</item>
+        <item>7</item>
+        <item>14</item>
+        <item>14</item>
+        <item>14</item>
+        <item>5</item>
+        <item>14</item>
+        <item>11</item>
+        <item>16</item>
+        <item>15</item>
         <item>8</item>
-        <item>12</item>
+        <item>16</item>
+        <item>15</item>
+        <item>9</item>
+        <item>9</item>
+        <item>9</item>
         <item>16</item>
         <item>9</item>
+        <item>6</item>
+        <item>9</item>
+        <item>3</item>
+        <item>13</item>
+        <item>4</item>
+        <item>14</item>
+        <item>4</item>
+        <item>14</item>
+        <item>9</item>
+        <item>4</item>
+        <item>12</item>
+        <item>10</item>
+        <item>7</item>
+        <item>7</item>
+        <item>9</item>
+        <item>10</item>
+        <item>9</item>
+        <item>7</item>
+        <item>10</item>
+        <item>8</item>
+        <item>16</item>
+        <item>16</item>
+        <item>15</item>
+        <item>16</item>
+        <item>13</item>
+        <item>14</item>
+        <item>11</item>
+        <item>5</item>
+        <item>4</item>
+        <item>4</item>
+        <item>14</item>
+        <item>8</item>
+        <item>11</item>
+        <item>9</item>
+        <item>6</item>
+        <item>12</item>
+        <item>10</item>
+        <item>7</item>
+        <item>10</item>
+        <item>16</item>
+        <item>13</item>
+        <item>12</item>
+        <item>9</item>
+        <item>9</item>
+        <item>15</item>
+        <item>8</item>
+        <item>15</item>
+        <item>12</item>
+        <item>9</item>
+        <item>14</item>
+        <item>10</item>
+        <item>9</item>
+        <item>9</item>
+        <item>11</item>
+        <item>16</item>
+        <item>12</item>
+        <item>12</item>
+        <item>14</item>
+        <item>9</item>
+        <item>12</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>3</item>
         <item>9</item>
         <item>8</item>
-        <item>10</item>
-        <item>10</item>
+        <item>12</item>
         <item>15</item>
-        <item>5</item>
-        <item>11</item>
-        <item>11</item>
+        <item>8</item>
+        <item>8</item>
+        <item>8</item>
         <item>10</item>
-        <item>13</item>
         <item>9</item>
-        <item>11</item>
-        <item>15</item>
         <item>14</item>
-        <item>13</item>
+        <item>4</item>
+        <item>11</item>
+        <item>10</item>
         <item>10</item>
         <item>12</item>
         <item>8</item>
+        <item>11</item>
         <item>14</item>
+        <item>13</item>
+        <item>13</item>
+        <item>9</item>
+        <item>11</item>
+        <item>8</item>
+        <item>13</item>
+        <item>6</item>
+        <item>14</item>
+        <item>10</item>
+        <item>13</item>
+        <item>15</item>
+        <item>13</item>
+        <item>14</item>
+        <item>9</item>
+        <item>7</item>
+        <item>13</item>
+        <item>9</item>
+        <item>13</item>
+        <item>5</item>
+        <item>10</item>
+        <item>10</item>
+        <item>12</item>
+        <item>9</item>
+        <item>8</item>
         <item>7</item>
         <item>15</item>
         <item>11</item>
-        <item>14</item>
-        <item>15</item>
-        <item>13</item>
-        <item>15</item>
         <item>9</item>
-        <item>7</item>
-        <item>14</item>
+        <item>8</item>
+        <item>8</item>
         <item>10</item>
         <item>14</item>
+        <item>11</item>
+        <item>12</item>
+        <item>8</item>
+        <item>3</item>
+        <item>12</item>
+        <item>8</item>
+        <item>8</item>
+        <item>3</item>
+        <item>14</item>
+        <item>9</item>
+        <item>12</item>
+        <item>12</item>
+        <item>6</item>
+        <item>9</item>
+        <item>8</item>
+        <item>4</item>
+        <item>10</item>
+        <item>7</item>
+        <item>9</item>
+        <item>15</item>
+        <item>11</item>
+        <item>8</item>
+        <item>9</item>
+        <item>15</item>
+        <item>16</item>
+        <item>6</item>
+        <item>5</item>
+        <item>9</item>
+        <item>9</item>
+        <item>15</item>
+        <item>13</item>
+        <item>11</item>
+        <item>15</item>
+        <item>8</item>
+        <item>12</item>
+        <item>4</item>
+        <item>15</item>
+        <item>14</item>
+        <item>5</item>
+        <item>9</item>
+        <item>15</item>
+        <item>11</item>
+        <item>4</item>
+        <item>16</item>
+        <item>12</item>
+        <item>7</item>
+        <item>16</item>
+        <item>7</item>
+        <item>15</item>
+        <item>4</item>
+        <item>9</item>
+        <item>10</item>
+        <item>4</item>
+        <item>7</item>
+        <item>12</item>
+        <item>8</item>
+        <item>5</item>
+        <item>6</item>
+        <item>11</item>
+        <item>14</item>
+        <item>14</item>
+        <item>14</item>
+        <item>10</item>
+        <item>8</item>
+        <item>5</item>
+        <item>9</item>
+        <item>4</item>
+        <item>3</item>
+        <item>15</item>
+        <item>8</item>
+        <item>9</item>
+        <item>12</item>
+        <item>15</item>
+        <item>9</item>
+        <item>8</item>
+        <item>4</item>
+        <item>5</item>
+        <item>5</item>
+        <item>9</item>
+        <item>9</item>
+        <item>7</item>
+        <item>6</item>
+        <item>11</item>
+        <item>3</item>
+        <item>15</item>
+        <item>10</item>
+        <item>8</item>
+        <item>12</item>
+        <item>14</item>
+        <item>13</item>
+        <item>15</item>
+        <item>10</item>
+        <item>6</item>
+        <item>10</item>
+        <item>4</item>
+        <item>9</item>
+        <item>5</item>
+        <item>9</item>
+        <item>3</item>
+        <item>7</item>
+        <item>12</item>
+        <item>6</item>
+        <item>16</item>
+        <item>10</item>
+        <item>7</item>
+        <item>8</item>
+        <item>14</item>
+        <item>9</item>
+        <item>7</item>
+        <item>8</item>
+        <item>8</item>
+        <item>3</item>
+        <item>16</item>
+        <item>14</item>
+        <item>10</item>
+        <item>10</item>
+        <item>16</item>
+        <item>7</item>
+        <item>11</item>
+        <item>5</item>
+        <item>16</item>
+        <item>8</item>
         <item>6</item>
         <item>10</item>
         <item>11</item>
-        <item>13</item>
-        <item>10</item>
-        <item>8</item>
-        <item>7</item>
+        <item>14</item>
         <item>15</item>
         <item>11</item>
         <item>9</item>
-        <item>8</item>
+        <item>6</item>
+        <item>4</item>
         <item>9</item>
-        <item>11</item>
-        <item>14</item>
+        <item>15</item>
+        <item>6</item>
         <item>12</item>
+        <item>6</item>
+        <item>16</item>
+        <item>10</item>
+        <item>5</item>
+        <item>15</item>
+        <item>15</item>
+        <item>10</item>
+        <item>16</item>
+        <item>11</item>
         <item>13</item>
-        <item>9</item>
+        <item>7</item>
+        <item>13</item>
+        <item>13</item>
+        <item>14</item>
+        <item>16</item>
+        <item>14</item>
+        <item>10</item>
+        <item>7</item>
+        <item>5</item>
+        <item>5</item>
+        <item>3</item>
         <item>4</item>
         <item>13</item>
         <item>8</item>
-        <item>9</item>
-        <item>4</item>
-        <item>15</item>
-        <item>10</item>
-        <item>13</item>
-        <item>13</item>
-        <item>7</item>
-        <item>10</item>
-        <item>9</item>
-        <item>5</item>
-        <item>11</item>
-        <item>8</item>
-        <item>9</item>
-        <item>16</item>
-        <item>12</item>
-        <item>9</item>
-        <item>9</item>
-        <item>15</item>
-        <item>16</item>
-        <item>7</item>
-        <item>6</item>
-        <item>9</item>
-        <item>9</item>
-        <item>15</item>
-        <item>14</item>
-        <item>11</item>
-        <item>15</item>
         <item>8</item>
         <item>13</item>
-        <item>5</item>
-        <item>16</item>
-        <item>15</item>
-        <item>6</item>
+        <item>11</item>
         <item>9</item>
-        <item>16</item>
-        <item>12</item>
-        <item>5</item>
-        <item>16</item>
+        <item>9</item>
         <item>12</item>
         <item>7</item>
-        <item>16</item>
-        <item>8</item>
-        <item>16</item>
-        <item>5</item>
-        <item>10</item>
-        <item>11</item>
-        <item>5</item>
-        <item>8</item>
-        <item>13</item>
-        <item>9</item>
-        <item>6</item>
-        <item>6</item>
-        <item>12</item>
-        <item>15</item>
-        <item>15</item>
-        <item>15</item>
-        <item>10</item>
-        <item>8</item>
-        <item>5</item>
-        <item>10</item>
-        <item>5</item>
-        <item>4</item>
-        <item>15</item>
-        <item>9</item>
-        <item>9</item>
-        <item>13</item>
-        <item>16</item>
-        <item>9</item>
-        <item>8</item>
-        <item>5</item>
-        <item>6</item>
-        <item>5</item>
-        <item>10</item>
-        <item>10</item>
-        <item>8</item>
         <item>7</item>
-        <item>12</item>
-        <item>4</item>
-        <item>16</item>
-        <item>10</item>
-        <item>8</item>
-        <item>13</item>
-        <item>15</item>
-        <item>14</item>
-        <item>16</item>
-        <item>11</item>
-        <item>7</item>
-        <item>11</item>
-        <item>5</item>
-        <item>10</item>
-        <item>6</item>
-        <item>9</item>
-        <item>4</item>
-        <item>7</item>
-        <item>13</item>
-        <item>6</item>
-        <item>16</item>
-        <item>11</item>
-        <item>8</item>
-        <item>8</item>
-        <item>15</item>
-        <item>10</item>
-        <item>8</item>
-        <item>9</item>
-        <item>9</item>
-        <item>4</item>
-        <item>16</item>
-        <item>15</item>
-        <item>11</item>
-        <item>10</item>
-        <item>16</item>
-        <item>7</item>
-        <item>12</item>
-        <item>6</item>
-        <item>16</item>
-        <item>8</item>
-        <item>6</item>
-        <item>11</item>
-        <item>12</item>
-        <item>15</item>
-        <item>16</item>
-        <item>11</item>
-        <item>10</item>
-        <item>7</item>
-        <item>5</item>
-        <item>10</item>
-        <item>15</item>
-        <item>6</item>
-        <item>13</item>
-        <item>7</item>
-        <item>16</item>
-        <item>10</item>
-        <item>6</item>
-        <item>16</item>
-        <item>16</item>
-        <item>10</item>
-        <item>16</item>
-        <item>12</item>
-        <item>14</item>
-        <item>8</item>
-        <item>13</item>
-        <item>13</item>
-        <item>15</item>
-        <item>16</item>
-        <item>15</item>
-        <item>11</item>
-        <item>8</item>
-        <item>6</item>
-        <item>6</item>
-        <item>4</item>
-        <item>5</item>
-        <item>13</item>
-        <item>8</item>
         <item>8</item>
         <item>14</item>
-        <item>12</item>
-        <item>9</item>
-        <item>9</item>
         <item>13</item>
-        <item>8</item>
-        <item>7</item>
-        <item>9</item>
-        <item>15</item>
-        <item>14</item>
         <item>10</item>
         <item>10</item>
         <item>13</item>
-        <item>8</item>
-        <item>8</item>
         <item>7</item>
-        <item>5</item>
-        <item>5</item>
-        <item>8</item>
         <item>7</item>
         <item>6</item>
-        <item>8</item>
-        <item>16</item>
-        <item>9</item>
-        <item>10</item>
-        <item>9</item>
-        <item>5</item>
-        <item>12</item>
-        <item>10</item>
+        <item>4</item>
+        <item>4</item>
         <item>7</item>
-        <item>10</item>
-        <item>12</item>
-        <item>12</item>
-        <item>13</item>
-        <item>9</item>
-        <item>12</item>
         <item>6</item>
-        <item>7</item>
+        <item>6</item>
+        <item>8</item>
+        <item>15</item>
+        <item>8</item>
+        <item>9</item>
+        <item>8</item>
+        <item>4</item>
+        <item>12</item>
+        <item>9</item>
+        <item>6</item>
+        <item>9</item>
+        <item>12</item>
         <item>11</item>
+        <item>12</item>
+        <item>9</item>
+        <item>11</item>
+        <item>5</item>
+        <item>6</item>
+        <item>10</item>
         <item>15</item>
         <item>9</item>
-        <item>10</item>
+        <item>9</item>
         <item>11</item>
-        <item>7</item>
+        <item>6</item>
         <item>15</item>
         <item>16</item>
     </integer-array>
@@ -716,7 +716,6 @@
         <item>4248300</item>
         <item>4251000</item>
         <item>4253500</item>
-        <item>4260400</item>
         <item>2263200</item>
         <item>2293900</item>
         <item>2412700</item>
@@ -731,7 +730,6 @@
         <item>2498100</item>
         <item>2406600</item>
         <item>2270600</item>
-        <item>2263200</item>
         <item>3188900</item>
         <item>2985900</item>
         <item>2937900</item>
@@ -757,14 +755,12 @@
         <item>1706900</item>
         <item>1704700</item>
         <item>1699800</item>
-        <item>1693300</item>
         <item>1815500</item>
         <item>1827499</item>
         <item>1858100</item>
         <item>1859500</item>
         <item>1829100</item>
         <item>1821099</item>
-        <item>1815500</item>
         <item>4042199</item>
         <item>4021500</item>
         <item>3968900</item>
@@ -789,7 +785,6 @@
         <item>3953300</item>
         <item>3923100</item>
         <item>3886800</item>
-        <item>3884500</item>
         <item>-1724599</item>
         <item>-1802700</item>
         <item>-1763800</item>
@@ -810,7 +805,6 @@
         <item>-7146200</item>
         <item>-7187399</item>
         <item>-8436000</item>
-        <item>-9000000</item>
         <item>-9000000</item>
         <item>-5197700</item>
         <item>-5489400</item>
@@ -851,11 +845,9 @@
         <item>-5451400</item>
         <item>-5448700</item>
         <item>-5476700</item>
-        <item>-5477000</item>
         <item>-3159800</item>
         <item>-3151200</item>
         <item>-3155800</item>
-        <item>-3159800</item>
         <item>1241500</item>
         <item>1248700</item>
         <item>1249600</item>
@@ -863,7 +855,6 @@
         <item>1253700</item>
         <item>1262100</item>
         <item>1248100</item>
-        <item>1241500</item>
         <item>5976600</item>
         <item>5983500</item>
         <item>5984100</item>
@@ -878,7 +869,6 @@
         <item>6057000</item>
         <item>5990700</item>
         <item>5977100</item>
-        <item>5976600</item>
         <item>3840100</item>
         <item>3884899</item>
         <item>3899000</item>
@@ -893,7 +883,6 @@
         <item>4184300</item>
         <item>4032300</item>
         <item>3844100</item>
-        <item>3840100</item>
         <item>4257400</item>
         <item>4260300</item>
         <item>4293200</item>
@@ -908,13 +897,11 @@
         <item>4488700</item>
         <item>4405200</item>
         <item>4358600</item>
-        <item>4257400</item>
         <item>1333400</item>
         <item>1315500</item>
         <item>1304700</item>
         <item>1310100</item>
         <item>1330600</item>
-        <item>1333400</item>
         <item>2058100</item>
         <item>2165500</item>
         <item>2172600</item>
@@ -929,7 +916,6 @@
         <item>2494800</item>
         <item>2487600</item>
         <item>2128700</item>
-        <item>2058100</item>
         <item>4995500</item>
         <item>4949700</item>
         <item>4957400</item>
@@ -972,7 +958,6 @@
         <item>4198300</item>
         <item>4135400</item>
         <item>4130599</item>
-        <item>4123599</item>
         <item>2595200</item>
         <item>2579100</item>
         <item>2557300</item>
@@ -1021,7 +1006,6 @@
         <item>1792100</item>
         <item>1791900</item>
         <item>1791100</item>
-        <item>1787200</item>
         <item>3224799</item>
         <item>3225200</item>
         <item>3228100</item>
@@ -1031,7 +1015,6 @@
         <item>3239000</item>
         <item>3236800</item>
         <item>3234599</item>
-        <item>3224799</item>
         <item>400300</item>
         <item>426400</item>
         <item>458700</item>
@@ -1041,7 +1024,6 @@
         <item>434500</item>
         <item>429600</item>
         <item>404800</item>
-        <item>400300</item>
         <item>-1728200</item>
         <item>-2045600</item>
         <item>-2288100</item>
@@ -1067,14 +1049,12 @@
         <item>1212800</item>
         <item>1203900</item>
         <item>1202700</item>
-        <item>1202700</item>
         <item>1746800</item>
         <item>1762000</item>
         <item>1764900</item>
         <item>1764500</item>
         <item>1752499</item>
         <item>1748699</item>
-        <item>1746800</item>
         <item>-3025900</item>
         <item>-3374400</item>
         <item>-2200800</item>
@@ -1087,7 +1067,6 @@
         <item>-2052799</item>
         <item>-2052499</item>
         <item>-2049100</item>
-        <item>-2052799</item>
         <item>2091600</item>
         <item>2370600</item>
         <item>2395300</item>
@@ -1101,12 +1080,10 @@
         <item>2231100</item>
         <item>2114100</item>
         <item>2097100</item>
-        <item>2091600</item>
         <item>2142300</item>
         <item>2149900</item>
         <item>2155200</item>
         <item>2148900</item>
-        <item>2142300</item>
         <item>2714200</item>
         <item>2680700</item>
         <item>2670200</item>
@@ -1125,7 +1102,6 @@
         <item>-5440300</item>
         <item>-5443800</item>
         <item>-5442400</item>
-        <item>-5439000</item>
         <item>-2476200</item>
         <item>-2690800</item>
         <item>-2663300</item>
@@ -1153,7 +1129,6 @@
         <item>5766000</item>
         <item>5766300</item>
         <item>5766300</item>
-        <item>5765100</item>
         <item>1588600</item>
         <item>1793900</item>
         <item>1849400</item>
@@ -1166,7 +1141,6 @@
         <item>1671300</item>
         <item>1589300</item>
         <item>1588800</item>
-        <item>1588600</item>
         <item>6030600</item>
         <item>4892000</item>
         <item>4167700</item>
@@ -1200,7 +1174,6 @@
         <item>7924500</item>
         <item>7821200</item>
         <item>7704900</item>
-        <item>7704500</item>
         <item>7774800</item>
         <item>7776200</item>
         <item>7782400</item>
@@ -1211,7 +1184,6 @@
         <item>7956200</item>
         <item>7868300</item>
         <item>7781300</item>
-        <item>7774800</item>
         <item>8286900</item>
         <item>8288500</item>
         <item>8295600</item>
@@ -1221,7 +1193,6 @@
         <item>8300300</item>
         <item>8298800</item>
         <item>8286900</item>
-        <item>8286900</item>
         <item>8156600</item>
         <item>8157400</item>
         <item>8294900</item>
@@ -1229,7 +1200,6 @@
         <item>8287300</item>
         <item>8253200</item>
         <item>8170300</item>
-        <item>8156600</item>
         <item>-1220900</item>
         <item>-1220500</item>
         <item>-1218100</item>
@@ -1240,7 +1210,6 @@
         <item>-1215000</item>
         <item>-1218500</item>
         <item>-1219900</item>
-        <item>-1220900</item>
         <item>-577300</item>
         <item>-1126400</item>
         <item>-1344500</item>
@@ -1296,7 +1265,6 @@
         <item>4661700</item>
         <item>4654400</item>
         <item>4623200</item>
-        <item>4581900</item>
         <item>650600</item>
         <item>627700</item>
         <item>436200</item>
@@ -1326,7 +1294,6 @@
         <item>-1882400</item>
         <item>-1983899</item>
         <item>-2015200</item>
-        <item>-2195700</item>
         <item>-1046200</item>
         <item>-1044200</item>
         <item>-1003200</item>
@@ -1341,7 +1308,6 @@
         <item>-1045400</item>
         <item>-1045500</item>
         <item>-1046200</item>
-        <item>-1046200</item>
         <item>-1333300</item>
         <item>-1327500</item>
         <item>-1156600</item>
@@ -1353,7 +1319,6 @@
         <item>-1324900</item>
         <item>-1328600</item>
         <item>-1329000</item>
-        <item>-1333300</item>
         <item>-5449900</item>
         <item>-5596500</item>
         <item>-1749800</item>
@@ -1363,12 +1328,10 @@
         <item>-2710600</item>
         <item>-2705500</item>
         <item>-2710600</item>
-        <item>-2719200</item>
         <item>-3380100</item>
         <item>-3379200</item>
         <item>-3374799</item>
         <item>-3372399</item>
-        <item>-3380100</item>
         <item>165900</item>
         <item>219899</item>
         <item>228900</item>
@@ -1383,7 +1346,6 @@
         <item>999900</item>
         <item>221400</item>
         <item>169200</item>
-        <item>165900</item>
         <item>3714300</item>
         <item>2150700</item>
         <item>1682500</item>
@@ -1412,7 +1374,6 @@
         <item>1092700</item>
         <item>954900</item>
         <item>803999</item>
-        <item>549900</item>
         <item>1984199</item>
         <item>2019100</item>
         <item>2247600</item>
@@ -1431,7 +1392,6 @@
         <item>1511600</item>
         <item>1490600</item>
         <item>1481400</item>
-        <item>1480300</item>
         <item>1197800</item>
         <item>1204400</item>
         <item>1210900</item>
@@ -1442,7 +1402,6 @@
         <item>1215400</item>
         <item>1199500</item>
         <item>1198300</item>
-        <item>1197800</item>
         <item>-1041600</item>
         <item>-1046700</item>
         <item>-1056800</item>
@@ -1450,7 +1409,6 @@
         <item>-1051400</item>
         <item>-1044200</item>
         <item>-1046700</item>
-        <item>-1041600</item>
         <item>3463200</item>
         <item>3464100</item>
         <item>3475500</item>
@@ -1461,7 +1419,6 @@
         <item>3564100</item>
         <item>3495500</item>
         <item>3481600</item>
-        <item>3463200</item>
         <item>4968700</item>
         <item>4894100</item>
         <item>4855200</item>
@@ -1503,7 +1460,6 @@
         <item>1212300</item>
         <item>1146100</item>
         <item>1099700</item>
-        <item>1091300</item>
         <item>5556100</item>
         <item>5489300</item>
         <item>5459400</item>
@@ -1522,7 +1478,6 @@
         <item>1558400</item>
         <item>1546600</item>
         <item>1525100</item>
-        <item>1520900</item>
         <item>1747000</item>
         <item>1747700</item>
         <item>1862099</item>
@@ -1538,7 +1493,6 @@
         <item>1892899</item>
         <item>1860800</item>
         <item>1811499</item>
-        <item>1747000</item>
         <item>2731600</item>
         <item>1944300</item>
         <item>2351500</item>
@@ -1562,7 +1516,6 @@
         <item>-97300</item>
         <item>-156100</item>
         <item>-212500</item>
-        <item>-501600</item>
         <item>-140400</item>
         <item>-133900</item>
         <item>-102200</item>
@@ -1575,7 +1528,6 @@
         <item>32300</item>
         <item>-71300</item>
         <item>-139400</item>
-        <item>-140400</item>
         <item>5832100</item>
         <item>5751800</item>
         <item>5789100</item>
@@ -1599,7 +1551,6 @@
         <item>2226300</item>
         <item>2224700</item>
         <item>2176900</item>
-        <item>2172500</item>
         <item>2077199</item>
         <item>2084700</item>
         <item>2182700</item>
@@ -1610,7 +1561,6 @@
         <item>2766700</item>
         <item>2600100</item>
         <item>2133400</item>
-        <item>2077199</item>
         <item>1235400</item>
         <item>1425700</item>
         <item>1516900</item>
@@ -1620,7 +1570,6 @@
         <item>1295700</item>
         <item>1271300</item>
         <item>1243300</item>
-        <item>1235400</item>
         <item>3717499</item>
         <item>3618099</item>
         <item>3528199</item>
@@ -1641,7 +1590,6 @@
         <item>2825200</item>
         <item>2804400</item>
         <item>2773500</item>
-        <item>2764000</item>
         <item>794400</item>
         <item>533500</item>
         <item>455100</item>
@@ -1682,7 +1630,6 @@
         <item>-1679300</item>
         <item>-1856600</item>
         <item>-1917299</item>
-        <item>-1919100</item>
         <item>-2104100</item>
         <item>-1900100</item>
         <item>-1679400</item>
@@ -1697,7 +1644,6 @@
         <item>-1980500</item>
         <item>-2101300</item>
         <item>-2101600</item>
-        <item>-2104100</item>
         <item>-5291900</item>
         <item>-5216900</item>
         <item>-5183300</item>
@@ -1707,7 +1653,6 @@
         <item>-5136200</item>
         <item>-5151300</item>
         <item>-5168300</item>
-        <item>-5291900</item>
         <item>383200</item>
         <item>545400</item>
         <item>546000</item>
@@ -1720,7 +1665,6 @@
         <item>532800</item>
         <item>531700</item>
         <item>525900</item>
-        <item>383200</item>
         <item>944200</item>
         <item>958700</item>
         <item>963599</item>
@@ -1728,7 +1672,6 @@
         <item>977200</item>
         <item>976700</item>
         <item>975500</item>
-        <item>944200</item>
         <item>667400</item>
         <item>737400</item>
         <item>738500</item>
@@ -1737,7 +1680,6 @@
         <item>869500</item>
         <item>689400</item>
         <item>689200</item>
-        <item>667400</item>
         <item>723900</item>
         <item>732500</item>
         <item>732700</item>
@@ -1747,11 +1689,9 @@
         <item>746300</item>
         <item>745700</item>
         <item>745100</item>
-        <item>723900</item>
         <item>103299</item>
         <item>104600</item>
         <item>103699</item>
-        <item>103299</item>
         <item>6139900</item>
         <item>6147400</item>
         <item>6209700</item>
@@ -1761,7 +1701,6 @@
         <item>6238100</item>
         <item>6235500</item>
         <item>6233600</item>
-        <item>6139900</item>
         <item>4337000</item>
         <item>4268500</item>
         <item>4234700</item>
@@ -1797,7 +1736,6 @@
         <item>5091300</item>
         <item>5073400</item>
         <item>4995500</item>
-        <item>4988800</item>
         <item>3456500</item>
         <item>3465000</item>
         <item>3468200</item>
@@ -1806,7 +1744,6 @@
         <item>3508700</item>
         <item>3495400</item>
         <item>3456700</item>
-        <item>3456500</item>
         <item>1199400</item>
         <item>1200200</item>
         <item>1223500</item>
@@ -1815,7 +1752,6 @@
         <item>1252600</item>
         <item>1251300</item>
         <item>1205400</item>
-        <item>1199400</item>
         <item>4152200</item>
         <item>4143200</item>
         <item>4110900</item>
@@ -1843,7 +1779,6 @@
         <item>4972600</item>
         <item>4943000</item>
         <item>4940000</item>
-        <item>4940000</item>
         <item>473900</item>
         <item>509100</item>
         <item>513100</item>
@@ -1858,12 +1793,10 @@
         <item>611200</item>
         <item>578900</item>
         <item>475600</item>
-        <item>473900</item>
         <item>3615300</item>
         <item>3612500</item>
         <item>3610799</item>
         <item>3614800</item>
-        <item>3615300</item>
         <item>6067800</item>
         <item>5977300</item>
         <item>7067100</item>
@@ -1885,7 +1818,6 @@
         <item>1342500</item>
         <item>1332800</item>
         <item>1322100</item>
-        <item>1306400</item>
         <item>945100</item>
         <item>903600</item>
         <item>727600</item>
@@ -1908,7 +1840,6 @@
         <item>1635000</item>
         <item>1593000</item>
         <item>1586700</item>
-        <item>1583200</item>
         <item>-145900</item>
         <item>-140400</item>
         <item>343300</item>
@@ -1917,7 +1848,6 @@
         <item>217200</item>
         <item>127699</item>
         <item>99900</item>
-        <item>-145900</item>
         <item>3817900</item>
         <item>3673800</item>
         <item>3480700</item>
@@ -1943,7 +1873,6 @@
         <item>-5480400</item>
         <item>-5482600</item>
         <item>-5488200</item>
-        <item>-5490000</item>
         <item>-5946300</item>
         <item>-5946100</item>
         <item>-5944200</item>
@@ -1957,7 +1886,6 @@
         <item>-5849500</item>
         <item>-5900300</item>
         <item>-5942000</item>
-        <item>-5946300</item>
         <item>1498600</item>
         <item>1453600</item>
         <item>1418800</item>
@@ -1980,7 +1908,6 @@
         <item>1327700</item>
         <item>1324100</item>
         <item>1324000</item>
-        <item>1323400</item>
         <item>1086500</item>
         <item>1102200</item>
         <item>1109600</item>
@@ -1992,7 +1919,6 @@
         <item>1245900</item>
         <item>1170100</item>
         <item>1092400</item>
-        <item>1086500</item>
         <item>138200</item>
         <item>116500</item>
         <item>195900</item>
@@ -2014,14 +1940,12 @@
         <item>2232800</item>
         <item>2225400</item>
         <item>2216300</item>
-        <item>2215600</item>
         <item>-5319400</item>
         <item>-5305200</item>
         <item>-5304100</item>
         <item>-5302100</item>
         <item>-5291500</item>
         <item>-5310600</item>
-        <item>-5319400</item>
         <item>1298600</item>
         <item>1298800</item>
         <item>1442000</item>
@@ -2036,7 +1960,6 @@
         <item>1601599</item>
         <item>1600200</item>
         <item>1500600</item>
-        <item>1298600</item>
         <item>4239200</item>
         <item>4274900</item>
         <item>4301600</item>
@@ -2047,7 +1970,6 @@
         <item>4655500</item>
         <item>4591800</item>
         <item>4519600</item>
-        <item>4239200</item>
         <item>1802199</item>
         <item>1829600</item>
         <item>1841500</item>
@@ -2061,7 +1983,6 @@
         <item>1834199</item>
         <item>1809500</item>
         <item>1803200</item>
-        <item>1802199</item>
         <item>4686900</item>
         <item>4617000</item>
         <item>4578700</item>
@@ -2104,7 +2025,6 @@
         <item>-158000</item>
         <item>-260400</item>
         <item>-689000</item>
-        <item>-911999</item>
         <item>-953500</item>
         <item>-1031700</item>
         <item>-1100700</item>
@@ -2134,7 +2054,6 @@
         <item>334100</item>
         <item>-177800</item>
         <item>-188400</item>
-        <item>-207399</item>
         <item>337500</item>
         <item>343500</item>
         <item>365600</item>
@@ -2144,7 +2063,6 @@
         <item>474200</item>
         <item>372800</item>
         <item>338900</item>
-        <item>337500</item>
         <item>-512600</item>
         <item>-512000</item>
         <item>31700</item>
@@ -2158,13 +2076,11 @@
         <item>108400</item>
         <item>81200</item>
         <item>-511500</item>
-        <item>-512600</item>
         <item>-551500</item>
         <item>-532300</item>
         <item>-528100</item>
         <item>-538300</item>
         <item>-549000</item>
-        <item>-551500</item>
         <item>5204200</item>
         <item>5144900</item>
         <item>5156900</item>
@@ -2185,7 +2101,6 @@
         <item>3176200</item>
         <item>3149200</item>
         <item>3137300</item>
-        <item>3122800</item>
         <item>2949100</item>
         <item>3041300</item>
         <item>3122000</item>
@@ -2198,7 +2113,6 @@
         <item>3095100</item>
         <item>3006800</item>
         <item>2954300</item>
-        <item>2949100</item>
         <item>5404400</item>
         <item>5404500</item>
         <item>5405300</item>
@@ -2208,7 +2122,6 @@
         <item>5429500</item>
         <item>5414700</item>
         <item>5405400</item>
-        <item>5404400</item>
         <item>1081700</item>
         <item>827200</item>
         <item>675800</item>
@@ -2275,7 +2188,6 @@
         <item>4928500</item>
         <item>4928200</item>
         <item>4897000</item>
-        <item>4897000</item>
         <item>1770700</item>
         <item>1785400</item>
         <item>1826899</item>
@@ -2286,7 +2198,6 @@
         <item>1841400</item>
         <item>1815500</item>
         <item>1791300</item>
-        <item>1770700</item>
         <item>3110800</item>
         <item>2995200</item>
         <item>2935700</item>
@@ -2312,7 +2223,6 @@
         <item>4338500</item>
         <item>3048200</item>
         <item>3047300</item>
-        <item>2879100</item>
         <item>2405000</item>
         <item>2405300</item>
         <item>2444900</item>
@@ -2325,7 +2235,6 @@
         <item>2595300</item>
         <item>2593100</item>
         <item>2582200</item>
-        <item>2405000</item>
         <item>2422500</item>
         <item>2474600</item>
         <item>2541900</item>
@@ -2334,11 +2243,9 @@
         <item>2711000</item>
         <item>2656800</item>
         <item>2423200</item>
-        <item>2422500</item>
         <item>2428100</item>
         <item>2428500</item>
         <item>2429700</item>
-        <item>2428100</item>
         <item>-467900</item>
         <item>-100000</item>
         <item>10400</item>
@@ -2351,7 +2258,6 @@
         <item>-174500</item>
         <item>-466600</item>
         <item>-467000</item>
-        <item>-467900</item>
         <item>3952000</item>
         <item>3918099</item>
         <item>3947200</item>
@@ -2368,11 +2274,9 @@
         <item>-586800</item>
         <item>-588400</item>
         <item>-781500</item>
-        <item>-781600</item>
         <item>-1660000</item>
         <item>-1659400</item>
         <item>-1659300</item>
-        <item>-1660000</item>
         <item>991499</item>
         <item>993200</item>
         <item>1327400</item>
@@ -2387,7 +2291,6 @@
         <item>1235200</item>
         <item>1079000</item>
         <item>991499</item>
-        <item>991499</item>
         <item>170100</item>
         <item>185800</item>
         <item>468700</item>
@@ -2397,7 +2300,6 @@
         <item>386900</item>
         <item>198200</item>
         <item>176200</item>
-        <item>170100</item>
         <item>-469600</item>
         <item>-468200</item>
         <item>-467100</item>
@@ -2410,7 +2312,6 @@
         <item>-372100</item>
         <item>-446300</item>
         <item>-454200</item>
-        <item>-469600</item>
         <item>-146800</item>
         <item>-143200</item>
         <item>-139800</item>
@@ -2423,14 +2324,12 @@
         <item>327400</item>
         <item>339300</item>
         <item>-145900</item>
-        <item>-146800</item>
         <item>-565800</item>
         <item>-563000</item>
         <item>-399900</item>
         <item>-398700</item>
         <item>-404200</item>
         <item>-563800</item>
-        <item>-565800</item>
         <item>-267200</item>
         <item>-251600</item>
         <item>-248400</item>
@@ -2440,7 +2339,6 @@
         <item>-127000</item>
         <item>-131800</item>
         <item>-140400</item>
-        <item>-267200</item>
         <item>-1144600</item>
         <item>-1142500</item>
         <item>-1006400</item>
@@ -2449,12 +2347,10 @@
         <item>-991200</item>
         <item>-995400</item>
         <item>-1001300</item>
-        <item>-1144600</item>
         <item>-87200</item>
         <item>-85000</item>
         <item>-84500</item>
         <item>-85400</item>
-        <item>-87200</item>
         <item>-1242200</item>
         <item>-1241200</item>
         <item>-1240300</item>
@@ -2465,7 +2361,6 @@
         <item>-1226000</item>
         <item>-1238400</item>
         <item>-1242000</item>
-        <item>-1242200</item>
         <item>1709400</item>
         <item>1734900</item>
         <item>1739200</item>
@@ -2473,7 +2368,6 @@
         <item>1736199</item>
         <item>1720700</item>
         <item>1713500</item>
-        <item>1709400</item>
         <item>3981500</item>
         <item>3813000</item>
         <item>3768000</item>
@@ -2498,7 +2392,6 @@
         <item>3464100</item>
         <item>3330700</item>
         <item>3322900</item>
-        <item>3311500</item>
         <item>2852400</item>
         <item>2910100</item>
         <item>3002800</item>
@@ -2510,7 +2403,6 @@
         <item>2868000</item>
         <item>2867700</item>
         <item>2853400</item>
-        <item>2852400</item>
         <item>1926500</item>
         <item>1937300</item>
         <item>1939600</item>
@@ -2519,7 +2411,6 @@
         <item>1975500</item>
         <item>1972200</item>
         <item>1932100</item>
-        <item>1926500</item>
         <item>4176100</item>
         <item>4056900</item>
         <item>4705000</item>
@@ -2566,13 +2457,11 @@
         <item>1386400</item>
         <item>1370900</item>
         <item>1379000</item>
-        <item>1390500</item>
         <item>4727000</item>
         <item>4709100</item>
         <item>4704900</item>
         <item>4710000</item>
         <item>4718200</item>
-        <item>4727000</item>
         <item>694100</item>
         <item>591900</item>
         <item>619900</item>
@@ -2619,7 +2508,6 @@
         <item>5528600</item>
         <item>5415500</item>
         <item>5390100</item>
-        <item>5390000</item>
         <item>4972200</item>
         <item>4954100</item>
         <item>4949100</item>
@@ -2666,11 +2554,9 @@
         <item>3211099</item>
         <item>2948500</item>
         <item>2766700</item>
-        <item>2766700</item>
         <item>4374900</item>
         <item>4372700</item>
         <item>4373000</item>
-        <item>4374900</item>
         <item>4374900</item>
         <item>4546800</item>
         <item>4551000</item>
@@ -2687,7 +2573,6 @@
         <item>4637500</item>
         <item>4550000</item>
         <item>4548500</item>
-        <item>4546800</item>
         <item>4186999</item>
         <item>4190500</item>
         <item>4194800</item>
@@ -2702,13 +2587,11 @@
         <item>4290000</item>
         <item>4283300</item>
         <item>4255600</item>
-        <item>4186999</item>
         <item>1805399</item>
         <item>1806200</item>
         <item>1812399</item>
         <item>1812399</item>
         <item>1811700</item>
-        <item>1805399</item>
         <item>-2225100</item>
         <item>-2500600</item>
         <item>-2560500</item>
@@ -2733,7 +2616,6 @@
         <item>712200</item>
         <item>587700</item>
         <item>457800</item>
-        <item>457300</item>
         <item>830700</item>
         <item>892600</item>
         <item>1135600</item>
@@ -2745,12 +2627,10 @@
         <item>1224600</item>
         <item>1224200</item>
         <item>1122800</item>
-        <item>830700</item>
         <item>976700</item>
         <item>977600</item>
         <item>977200</item>
         <item>977000</item>
-        <item>976700</item>
         <item>4151900</item>
         <item>4109300</item>
         <item>4085400</item>
@@ -2809,7 +2689,6 @@
         <item>2220400</item>
         <item>2213600</item>
         <item>2212900</item>
-        <item>2211000</item>
         <item>1411600</item>
         <item>1411900</item>
         <item>2001800</item>
@@ -2825,12 +2704,10 @@
         <item>1528700</item>
         <item>1509300</item>
         <item>1418900</item>
-        <item>1411600</item>
         <item>2053800</item>
         <item>2054100</item>
         <item>2055399</item>
         <item>2055000</item>
-        <item>2053800</item>
         <item>1439500</item>
         <item>1447000</item>
         <item>1480200</item>
@@ -2840,7 +2717,6 @@
         <item>1456800</item>
         <item>1442900</item>
         <item>1441200</item>
-        <item>1439500</item>
         <item>1472100</item>
         <item>1605800</item>
         <item>1627900</item>
@@ -2851,19 +2727,16 @@
         <item>2500100</item>
         <item>1633299</item>
         <item>1550000</item>
-        <item>1472100</item>
         <item>1682400</item>
         <item>1675500</item>
         <item>1667599</item>
         <item>1672300</item>
-        <item>1682400</item>
         <item>3578700</item>
         <item>3603400</item>
         <item>3607400</item>
         <item>3603300</item>
         <item>3587900</item>
         <item>3581900</item>
-        <item>3578700</item>
         <item>3578700</item>
         <item>-2052600</item>
         <item>-2046800</item>
@@ -2877,7 +2750,6 @@
         <item>-2033800</item>
         <item>-2042000</item>
         <item>-2043600</item>
-        <item>-2052600</item>
         <item>-1977799</item>
         <item>-1977300</item>
         <item>-1972800</item>
@@ -2886,13 +2758,11 @@
         <item>-1966900</item>
         <item>-1968900</item>
         <item>-1974100</item>
-        <item>-1977799</item>
         <item>-1048800</item>
         <item>-1038200</item>
         <item>-1033799</item>
         <item>-1046200</item>
         <item>-1048300</item>
-        <item>-1048800</item>
         <item>-70400</item>
         <item>-64400</item>
         <item>444000</item>
@@ -2910,7 +2780,6 @@
         <item>702500</item>
         <item>701300</item>
         <item>700500</item>
-        <item>694900</item>
         <item>-1712500</item>
         <item>-1711300</item>
         <item>-1626400</item>
@@ -2925,7 +2794,6 @@
         <item>-1467600</item>
         <item>-1489500</item>
         <item>-1602799</item>
-        <item>-1712500</item>
         <item>1453500</item>
         <item>1834600</item>
         <item>2888000</item>
@@ -2940,7 +2808,6 @@
         <item>2113500</item>
         <item>2059199</item>
         <item>1859199</item>
-        <item>1453500</item>
         <item>85500</item>
         <item>242600</item>
         <item>245699</item>
@@ -2955,7 +2822,6 @@
         <item>143200</item>
         <item>121900</item>
         <item>95300</item>
-        <item>85500</item>
         <item>397700</item>
         <item>270200</item>
         <item>240400</item>
@@ -2988,16 +2854,13 @@
         <item>-1847900</item>
         <item>-2234200</item>
         <item>-2234700</item>
-        <item>-2276200</item>
         <item>-2240000</item>
         <item>-2239200</item>
         <item>-2239000</item>
         <item>-2239600</item>
-        <item>-2240000</item>
         <item>-1989200</item>
         <item>-1989000</item>
         <item>-1988600</item>
-        <item>-1989200</item>
         <item>1453400</item>
         <item>1370100</item>
         <item>1300400</item>
@@ -3021,7 +2884,6 @@
         <item>-2902700</item>
         <item>-2905600</item>
         <item>-2912200</item>
-        <item>-2913100</item>
         <item>789600</item>
         <item>637500</item>
         <item>427100</item>
@@ -3043,7 +2905,6 @@
         <item>1455300</item>
         <item>1228000</item>
         <item>1079700</item>
-        <item>1070800</item>
         <item>5075400</item>
         <item>5075600</item>
         <item>5124500</item>
@@ -3059,7 +2920,6 @@
         <item>5318000</item>
         <item>5300700</item>
         <item>5223500</item>
-        <item>5075400</item>
         <item>6128500</item>
         <item>5930500</item>
         <item>5890600</item>
@@ -3081,13 +2941,11 @@
         <item>-52800</item>
         <item>-50400</item>
         <item>-54400</item>
-        <item>-55300</item>
         <item>-1895600</item>
         <item>-1906400</item>
         <item>-1915500</item>
         <item>-1907400</item>
         <item>-1896800</item>
-        <item>-1895600</item>
         <item>-4573900</item>
         <item>-5085300</item>
         <item>-3911399</item>
@@ -3102,7 +2960,6 @@
         <item>-4372900</item>
         <item>-4374100</item>
         <item>-4422400</item>
-        <item>-4435700</item>
         <item>-5262100</item>
         <item>-5257000</item>
         <item>-5254400</item>
@@ -3112,7 +2969,6 @@
         <item>-5252200</item>
         <item>-5256200</item>
         <item>-5257200</item>
-        <item>-5262100</item>
         <item>-3054500</item>
         <item>-3053900</item>
         <item>-3022800</item>
@@ -3120,14 +2976,12 @@
         <item>-2925200</item>
         <item>-2927800</item>
         <item>-3054500</item>
-        <item>-3054500</item>
         <item>-4971400</item>
         <item>-4970500</item>
         <item>-4968100</item>
         <item>-4963900</item>
         <item>-4964300</item>
         <item>-4966700</item>
-        <item>-4971400</item>
         <item>-3548800</item>
         <item>-3542799</item>
         <item>-3499600</item>
@@ -3139,11 +2993,9 @@
         <item>-3544400</item>
         <item>-3546000</item>
         <item>-3548299</item>
-        <item>-3548800</item>
         <item>-3769300</item>
         <item>-3769200</item>
         <item>-3768800</item>
-        <item>-3769300</item>
         <item>1664999</item>
         <item>1729400</item>
         <item>1900000</item>
@@ -3159,7 +3011,6 @@
         <item>1749299</item>
         <item>1700000</item>
         <item>1693700</item>
-        <item>1664999</item>
         <item>833500</item>
         <item>720400</item>
         <item>720400</item>
@@ -3190,7 +3041,6 @@
         <item>-1665200</item>
         <item>-1668400</item>
         <item>-1990599</item>
-        <item>-2252500</item>
         <item>-1055300</item>
         <item>-948400</item>
         <item>-947899</item>
@@ -3205,7 +3055,6 @@
         <item>-974499</item>
         <item>-1045400</item>
         <item>-1052100</item>
-        <item>-1055300</item>
         <item>-2318200</item>
         <item>-2061000</item>
         <item>-2043900</item>
@@ -3219,7 +3068,6 @@
         <item>-2149000</item>
         <item>-2156300</item>
         <item>-2317900</item>
-        <item>-2318200</item>
         <item>-1719400</item>
         <item>-1675300</item>
         <item>-1670799</item>
@@ -3235,7 +3083,6 @@
         <item>-1597200</item>
         <item>-1598800</item>
         <item>-1600300</item>
-        <item>-1719400</item>
         <item>-2790000</item>
         <item>-2765000</item>
         <item>-2763300</item>
@@ -3246,14 +3093,12 @@
         <item>-2383600</item>
         <item>-2789800</item>
         <item>-2790000</item>
-        <item>-2790000</item>
         <item>-2340300</item>
         <item>-2266500</item>
         <item>-2265400</item>
         <item>-2263500</item>
         <item>-2336000</item>
         <item>-2339100</item>
-        <item>-2340300</item>
         <item>-2337300</item>
         <item>-2324700</item>
         <item>-2315900</item>
@@ -3264,12 +3109,10 @@
         <item>-1857300</item>
         <item>-2335100</item>
         <item>-2336600</item>
-        <item>-2337300</item>
         <item>-1484100</item>
         <item>-1482400</item>
         <item>-1479600</item>
         <item>-1483400</item>
-        <item>-1484100</item>
         <item>-1657999</item>
         <item>-1657300</item>
         <item>-1655399</item>
@@ -3279,13 +3122,11 @@
         <item>-1579700</item>
         <item>-1581300</item>
         <item>-1656900</item>
-        <item>-1657999</item>
         <item>-2181500</item>
         <item>-2181400</item>
         <item>-2179500</item>
         <item>-2180200</item>
         <item>-2180900</item>
-        <item>-2181500</item>
         <item>-913200</item>
         <item>-922700</item>
         <item>-1164000</item>
@@ -3298,7 +3139,6 @@
         <item>-458900</item>
         <item>-451600</item>
         <item>-457700</item>
-        <item>-458900</item>
         <item>1075000</item>
         <item>825600</item>
         <item>556400</item>
@@ -3318,7 +3158,6 @@
         <item>546800</item>
         <item>538900</item>
         <item>536600</item>
-        <item>464200</item>
         <item>2985800</item>
         <item>2517800</item>
         <item>2370600</item>
@@ -3351,7 +3190,6 @@
         <item>4679100</item>
         <item>4678700</item>
         <item>4676300</item>
-        <item>4675400</item>
         <item>-2507500</item>
         <item>-2506900</item>
         <item>-2393400</item>
@@ -3359,7 +3197,6 @@
         <item>-2466200</item>
         <item>-2466900</item>
         <item>-2467800</item>
-        <item>-2507500</item>
         <item>1811300</item>
         <item>1788400</item>
         <item>1791400</item>
@@ -3382,7 +3219,6 @@
         <item>3820800</item>
         <item>3802200</item>
         <item>3716599</item>
-        <item>3696300</item>
         <item>3694000</item>
         <item>3852200</item>
         <item>3860300</item>
@@ -3392,7 +3228,6 @@
         <item>3785000</item>
         <item>3780700</item>
         <item>3695400</item>
-        <item>3694000</item>
         <item>3003400</item>
         <item>3003700</item>
         <item>3281400</item>
@@ -3400,7 +3235,6 @@
         <item>3311699</item>
         <item>3311399</item>
         <item>3014000</item>
-        <item>3003400</item>
         <item>3937299</item>
         <item>3937500</item>
         <item>3942799</item>
@@ -3409,7 +3243,6 @@
         <item>3972600</item>
         <item>3969900</item>
         <item>3945500</item>
-        <item>3937299</item>
         <item>430300</item>
         <item>465200</item>
         <item>535600</item>
@@ -3418,11 +3251,9 @@
         <item>807799</item>
         <item>763200</item>
         <item>736300</item>
-        <item>430300</item>
         <item>300000</item>
         <item>300800</item>
         <item>301300</item>
-        <item>300000</item>
         <item>-2328500</item>
         <item>-2403200</item>
         <item>-2448300</item>
@@ -3453,7 +3284,6 @@
         <item>2475100</item>
         <item>2452100</item>
         <item>2448500</item>
-        <item>2447100</item>
         <item>-2136600</item>
         <item>-2135200</item>
         <item>-2128100</item>
@@ -3464,7 +3294,6 @@
         <item>-2091500</item>
         <item>-2116100</item>
         <item>-2127700</item>
-        <item>-2136600</item>
         <item>4548000</item>
         <item>4383800</item>
         <item>4368300</item>
@@ -3509,13 +3338,11 @@
         <item>7137200</item>
         <item>6580000</item>
         <item>6440400</item>
-        <item>6424200</item>
         <item>5445800</item>
         <item>5464000</item>
         <item>5468500</item>
         <item>5468400</item>
         <item>5468300</item>
-        <item>5445800</item>
         <item>-239299</item>
         <item>-266000</item>
         <item>-284000</item>
@@ -3556,7 +3383,6 @@
         <item>-1160600</item>
         <item>-1161000</item>
         <item>-1229700</item>
-        <item>-1230800</item>
         <item>-717500</item>
         <item>-716700</item>
         <item>-712600</item>
@@ -3568,7 +3394,6 @@
         <item>-433600</item>
         <item>-709500</item>
         <item>-713200</item>
-        <item>-717500</item>
         <item>-1022800</item>
         <item>-1010000</item>
         <item>-975200</item>
@@ -3583,7 +3408,6 @@
         <item>-1014800</item>
         <item>-1016499</item>
         <item>-1020600</item>
-        <item>-1022800</item>
         <item>948900</item>
         <item>967200</item>
         <item>1070600</item>
@@ -3599,7 +3423,6 @@
         <item>1802100</item>
         <item>1269700</item>
         <item>950000</item>
-        <item>948900</item>
         <item>5835100</item>
         <item>5537800</item>
         <item>5619600</item>
@@ -3620,19 +3443,16 @@
         <item>142400</item>
         <item>135100</item>
         <item>121300</item>
-        <item>116700</item>
         <item>-1603099</item>
         <item>-1599700</item>
         <item>-1597000</item>
         <item>-1591200</item>
         <item>-1597400</item>
         <item>-1602799</item>
-        <item>-1603099</item>
         <item>-799300</item>
         <item>-793200</item>
         <item>-789000</item>
         <item>-795000</item>
-        <item>-799300</item>
         <item>-4036999</item>
         <item>-4035799</item>
         <item>-4031300</item>
@@ -3642,7 +3462,6 @@
         <item>-3707100</item>
         <item>-4029800</item>
         <item>-4033600</item>
-        <item>-4036999</item>
         <item>4600600</item>
         <item>4553000</item>
         <item>4546900</item>
@@ -3676,14 +3495,12 @@
         <item>7896400</item>
         <item>7875500</item>
         <item>7875400</item>
-        <item>7866900</item>
         <item>7082700</item>
         <item>7086300</item>
         <item>7108700</item>
         <item>7114400</item>
         <item>7115600</item>
         <item>7103900</item>
-        <item>7082700</item>
         <item>4835200</item>
         <item>4775600</item>
         <item>4775900</item>
@@ -3715,7 +3532,6 @@
         <item>4390300</item>
         <item>4389600</item>
         <item>4399100</item>
-        <item>4396900</item>
         <item>1230700</item>
         <item>1233900</item>
         <item>1245400</item>
@@ -3731,7 +3547,6 @@
         <item>1298300</item>
         <item>1246500</item>
         <item>1240500</item>
-        <item>1230700</item>
         <item>-166200</item>
         <item>-83400</item>
         <item>282200</item>
@@ -3747,7 +3562,6 @@
         <item>447800</item>
         <item>308300</item>
         <item>242899</item>
-        <item>-166200</item>
         <item>396000</item>
         <item>183800</item>
         <item>233599</item>
@@ -3785,7 +3599,6 @@
         <item>151200</item>
         <item>23200</item>
         <item>-500</item>
-        <item>-1500</item>
         <item>1315300</item>
         <item>1315600</item>
         <item>1323900</item>
@@ -3799,7 +3612,6 @@
         <item>1380300</item>
         <item>1316500</item>
         <item>1316200</item>
-        <item>1315300</item>
         <item>1800500</item>
         <item>1803300</item>
         <item>1805300</item>
@@ -3807,7 +3619,6 @@
         <item>1805699</item>
         <item>1805500</item>
         <item>1805399</item>
-        <item>1800500</item>
         <item>3490999</item>
         <item>3270500</item>
         <item>3251200</item>
@@ -3848,7 +3659,6 @@
         <item>2151300</item>
         <item>2140900</item>
         <item>2134900</item>
-        <item>2118200</item>
         <item>1370800</item>
         <item>1308300</item>
         <item>779800</item>
@@ -3879,7 +3689,6 @@
         <item>-4970100</item>
         <item>-4971200</item>
         <item>-4972800</item>
-        <item>-4972900</item>
         <item>-4647500</item>
         <item>-4644000</item>
         <item>-4610400</item>
@@ -3890,7 +3699,6 @@
         <item>-4641900</item>
         <item>-4646200</item>
         <item>-4646600</item>
-        <item>-4647500</item>
         <item>-3873899</item>
         <item>-3873500</item>
         <item>-3870200</item>
@@ -3898,28 +3706,23 @@
         <item>-3779600</item>
         <item>-3786099</item>
         <item>-3873500</item>
-        <item>-3873899</item>
         <item>-2239800</item>
         <item>-2147500</item>
         <item>-2148100</item>
         <item>-2233700</item>
         <item>-2237400</item>
-        <item>-2239800</item>
         <item>-1159000</item>
         <item>-1157700</item>
         <item>-1151700</item>
         <item>-1151600</item>
         <item>-1151900</item>
-        <item>-1159000</item>
         <item>-1705999</item>
         <item>-1704600</item>
         <item>-1705000</item>
-        <item>-1705999</item>
         <item>-1589800</item>
         <item>-1589500</item>
         <item>-1588500</item>
         <item>-1589200</item>
-        <item>-1589800</item>
         <item>849400</item>
         <item>820200</item>
         <item>746000</item>
@@ -3962,7 +3765,6 @@
         <item>-935600</item>
         <item>-943099</item>
         <item>-943800</item>
-        <item>-944400</item>
         <item>-950300</item>
         <item>-942700</item>
         <item>-933600</item>
@@ -3974,7 +3776,6 @@
         <item>-868500</item>
         <item>-894699</item>
         <item>-946000</item>
-        <item>-950300</item>
         <item>3892400</item>
         <item>3520800</item>
         <item>3541800</item>
@@ -4005,7 +3806,6 @@
         <item>-1863800</item>
         <item>-1901300</item>
         <item>-2145600</item>
-        <item>-2234500</item>
         <item>-1597900</item>
         <item>-1564000</item>
         <item>-1560400</item>
@@ -4013,7 +3813,6 @@
         <item>-1583900</item>
         <item>-1585700</item>
         <item>-1595000</item>
-        <item>-1597900</item>
         <item>3827100</item>
         <item>3609899</item>
         <item>3581199</item>
@@ -4029,7 +3828,6 @@
         <item>1129600</item>
         <item>1013599</item>
         <item>1007499</item>
-        <item>1004900</item>
         <item>-1079100</item>
         <item>-1078800</item>
         <item>-630100</item>
@@ -4044,7 +3842,6 @@
         <item>-940800</item>
         <item>-1078700</item>
         <item>-1079100</item>
-        <item>-1079100</item>
         <item>2069800</item>
         <item>2070000</item>
         <item>2070300</item>
@@ -4058,7 +3855,6 @@
         <item>2563400</item>
         <item>2195000</item>
         <item>2194500</item>
-        <item>2069800</item>
         <item>-662700</item>
         <item>-835500</item>
         <item>-1176100</item>
@@ -4099,7 +3895,6 @@
         <item>1931800</item>
         <item>1931299</item>
         <item>1929700</item>
-        <item>1927000</item>
         <item>587200</item>
         <item>587300</item>
         <item>588100</item>
@@ -4107,24 +3902,20 @@
         <item>588700</item>
         <item>588200</item>
         <item>587200</item>
-        <item>587200</item>
         <item>2819500</item>
         <item>2821500</item>
         <item>2821600</item>
         <item>2821700</item>
         <item>2820900</item>
         <item>2820500</item>
-        <item>2819500</item>
         <item>1839399</item>
         <item>1839600</item>
         <item>1841400</item>
         <item>1841100</item>
-        <item>1839399</item>
         <item>-38100</item>
         <item>-37900</item>
         <item>-36500</item>
         <item>-37200</item>
-        <item>-38100</item>
         <item>1672000</item>
         <item>1672800</item>
         <item>1676300</item>
@@ -4132,13 +3923,11 @@
         <item>1675700</item>
         <item>1675400</item>
         <item>1672900</item>
-        <item>1672000</item>
         <item>19000</item>
         <item>81800</item>
         <item>81600</item>
         <item>80700</item>
         <item>19500</item>
-        <item>19000</item>
         <item>19000</item>
         <item>3403400</item>
         <item>2584100</item>
@@ -4169,7 +3958,6 @@
         <item>1984800</item>
         <item>1951599</item>
         <item>1934600</item>
-        <item>1891000</item>
         <item>5121400</item>
         <item>5127400</item>
         <item>5158900</item>
@@ -4178,7 +3966,6 @@
         <item>5240200</item>
         <item>5241400</item>
         <item>5209500</item>
-        <item>5121400</item>
         <item>5176400</item>
         <item>5182500</item>
         <item>5240200</item>
@@ -4188,7 +3975,6 @@
         <item>5203400</item>
         <item>5197600</item>
         <item>5196200</item>
-        <item>5176400</item>
         <item>5134600</item>
         <item>5163800</item>
         <item>5197500</item>
@@ -4197,12 +3983,10 @@
         <item>5199300</item>
         <item>5195800</item>
         <item>5137400</item>
-        <item>5134600</item>
         <item>2575800</item>
         <item>2577900</item>
         <item>2578000</item>
         <item>2576400</item>
-        <item>2575800</item>
         <item>-3352600</item>
         <item>-3391200</item>
         <item>-3493800</item>
@@ -4224,14 +4008,12 @@
         <item>4229400</item>
         <item>4222700</item>
         <item>4081600</item>
-        <item>3717199</item>
         <item>4173400</item>
         <item>4190100</item>
         <item>4190699</item>
         <item>4190600</item>
         <item>4174900</item>
         <item>4173599</item>
-        <item>4173400</item>
         <item>1253300</item>
         <item>1253500</item>
         <item>1259000</item>
@@ -4241,7 +4023,6 @@
         <item>1296100</item>
         <item>1294100</item>
         <item>1288300</item>
-        <item>1253300</item>
         <item>122900</item>
         <item>64800</item>
         <item>212400</item>
@@ -4265,7 +4046,6 @@
         <item>1838200</item>
         <item>1832999</item>
         <item>1831700</item>
-        <item>1830800</item>
         <item>1768000</item>
         <item>1833599</item>
         <item>1834700</item>
@@ -4278,7 +4058,6 @@
         <item>1834300</item>
         <item>1775500</item>
         <item>1768799</item>
-        <item>1768000</item>
         <item>842600</item>
         <item>863200</item>
         <item>1050300</item>
@@ -4299,20 +4078,17 @@
         <item>-1950900</item>
         <item>-1952799</item>
         <item>-1954600</item>
-        <item>-1965599</item>
         <item>-2024800</item>
         <item>-2023300</item>
         <item>-2018700</item>
         <item>-2013800</item>
         <item>-2019300</item>
-        <item>-2024800</item>
         <item>-1436200</item>
         <item>-1430400</item>
         <item>-1424600</item>
         <item>-1321700</item>
         <item>-1326600</item>
         <item>-1335200</item>
-        <item>-1436200</item>
         <item>-1407400</item>
         <item>-1404300</item>
         <item>-1400400</item>
@@ -4323,7 +4099,6 @@
         <item>-1397600</item>
         <item>-1401900</item>
         <item>-1407000</item>
-        <item>-1407400</item>
         <item>4255600</item>
         <item>4232800</item>
         <item>4191700</item>
@@ -4357,7 +4132,6 @@
         <item>-1279600</item>
         <item>-1298200</item>
         <item>-1298600</item>
-        <item>-1298700</item>
         <item>-2863200</item>
         <item>-3430800</item>
         <item>-3478600</item>
@@ -4375,7 +4149,6 @@
         <item>-4662500</item>
         <item>-4667000</item>
         <item>-4690400</item>
-        <item>-4697900</item>
         <item>-1648999</item>
         <item>-1747400</item>
         <item>-1799700</item>
@@ -4417,7 +4190,6 @@
         <item>141900</item>
         <item>146800</item>
         <item>141400</item>
-        <item>144200</item>
         <item>5513700</item>
         <item>5258100</item>
         <item>5159100</item>
@@ -4432,7 +4204,6 @@
         <item>5637500</item>
         <item>5601800</item>
         <item>5521300</item>
-        <item>5513700</item>
         <item>6081800</item>
         <item>6087300</item>
         <item>6246500</item>
@@ -4458,14 +4229,12 @@
         <item>-6165700</item>
         <item>-6167400</item>
         <item>-6174600</item>
-        <item>-6234800</item>
         <item>-6317600</item>
         <item>-6326100</item>
         <item>-6342900</item>
         <item>-6342200</item>
         <item>-6292600</item>
         <item>-6301300</item>
-        <item>-6317600</item>
         <item>1928800</item>
         <item>1947100</item>
         <item>1998300</item>
@@ -4490,7 +4259,6 @@
         <item>4658800</item>
         <item>4663400</item>
         <item>4653400</item>
-        <item>4614100</item>
         <item>1175600</item>
         <item>2142300</item>
         <item>2343400</item>
@@ -4512,7 +4280,6 @@
         <item>17092400</item>
         <item>17999900</item>
         <item>18000000</item>
-        <item>-18000000</item>
         <item>-7201100</item>
         <item>-6860899</item>
         <item>-6417400</item>
@@ -4552,11 +4319,9 @@
         <item>15886400</item>
         <item>15894300</item>
         <item>15884100</item>
-        <item>15878400</item>
         <item>15907400</item>
         <item>15903800</item>
         <item>15910400</item>
-        <item>15907400</item>
         <item>-6986700</item>
         <item>-7001500</item>
         <item>-7002500</item>
@@ -4564,7 +4329,6 @@
         <item>-7006200</item>
         <item>-7005100</item>
         <item>-6988700</item>
-        <item>-6986700</item>
         <item>2101800</item>
         <item>1992200</item>
         <item>1991000</item>
@@ -4579,7 +4343,6 @@
         <item>2112000</item>
         <item>2124300</item>
         <item>2117700</item>
-        <item>2101800</item>
         <item>4862800</item>
         <item>4614500</item>
         <item>4545800</item>
@@ -4594,7 +4357,6 @@
         <item>4858900</item>
         <item>5062200</item>
         <item>4887700</item>
-        <item>4862800</item>
         <item>1854300</item>
         <item>1824400</item>
         <item>1755099</item>
@@ -4609,13 +4371,11 @@
         <item>1936700</item>
         <item>1962399</item>
         <item>1951100</item>
-        <item>1854300</item>
         <item>-5961200</item>
         <item>-5942200</item>
         <item>-5951600</item>
         <item>-5962900</item>
         <item>-5965100</item>
-        <item>-5961200</item>
         <item>9233900</item>
         <item>8921200</item>
         <item>8910400</item>
@@ -4630,7 +4390,6 @@
         <item>9248900</item>
         <item>9249800</item>
         <item>9268000</item>
-        <item>9233900</item>
         <item>419700</item>
         <item>547200</item>
         <item>587300</item>
@@ -4673,7 +4432,6 @@
         <item>2803500</item>
         <item>2613000</item>
         <item>2590300</item>
-        <item>2528400</item>
         <item>5045900</item>
         <item>5056900</item>
         <item>5077700</item>
@@ -4722,7 +4480,6 @@
         <item>-6279900</item>
         <item>-6279600</item>
         <item>-6279000</item>
-        <item>-6281100</item>
         <item>-6483199</item>
         <item>-6487000</item>
         <item>-6488600</item>
@@ -4732,7 +4489,6 @@
         <item>-6467800</item>
         <item>-6464700</item>
         <item>-6465300</item>
-        <item>-6483199</item>
         <item>11461100</item>
         <item>11431700</item>
         <item>11407600</item>
@@ -4742,7 +4498,6 @@
         <item>11536400</item>
         <item>11532300</item>
         <item>11472400</item>
-        <item>11461100</item>
         <item>-6964500</item>
         <item>-6873900</item>
         <item>-6779800</item>
@@ -4768,14 +4523,12 @@
         <item>-6819600</item>
         <item>-6822799</item>
         <item>-6823800</item>
-        <item>-6825100</item>
         <item>-6295300</item>
         <item>-6325800</item>
         <item>-6324300</item>
         <item>-6321800</item>
         <item>-6299800</item>
         <item>-6294700</item>
-        <item>-6295300</item>
         <item>-5756700</item>
         <item>-5336900</item>
         <item>-4098800</item>
@@ -4788,7 +4541,6 @@
         <item>-2930100</item>
         <item>-2933100</item>
         <item>-2934300</item>
-        <item>-2930100</item>
         <item>-7365700</item>
         <item>-8041500</item>
         <item>-8047100</item>
@@ -4802,12 +4554,10 @@
         <item>-7273500</item>
         <item>-7303600</item>
         <item>-7315800</item>
-        <item>-7365700</item>
         <item>-7304700</item>
         <item>-7307200</item>
         <item>-7298600</item>
         <item>-7291500</item>
-        <item>-7304700</item>
         <item>8874600</item>
         <item>8913400</item>
         <item>8977500</item>
@@ -4826,7 +4576,6 @@
         <item>341700</item>
         <item>342500</item>
         <item>328800</item>
-        <item>335700</item>
         <item>1999899</item>
         <item>2068499</item>
         <item>2205200</item>
@@ -4854,7 +4603,6 @@
         <item>1659300</item>
         <item>1659500</item>
         <item>1660800</item>
-        <item>1660400</item>
         <item>-8922300</item>
         <item>-8915200</item>
         <item>-8847600</item>
@@ -4867,7 +4615,6 @@
         <item>-8785000</item>
         <item>-8891900</item>
         <item>-8892600</item>
-        <item>-8922300</item>
         <item>-14100200</item>
         <item>-12554500</item>
         <item>-8239700</item>
@@ -4901,7 +4648,6 @@
         <item>-10285500</item>
         <item>-10276500</item>
         <item>-10361600</item>
-        <item>-10373500</item>
         <item>-7791700</item>
         <item>-7794400</item>
         <item>-7798300</item>
@@ -4912,7 +4658,6 @@
         <item>-7295099</item>
         <item>-7409900</item>
         <item>-7758700</item>
-        <item>-7791700</item>
         <item>-7356900</item>
         <item>-7836799</item>
         <item>-7841400</item>
@@ -4922,7 +4667,6 @@
         <item>-7353400</item>
         <item>-7347700</item>
         <item>-7349899</item>
-        <item>-7356900</item>
         <item>-6644799</item>
         <item>-6687399</item>
         <item>-7130500</item>
@@ -4930,7 +4674,6 @@
         <item>-6438100</item>
         <item>-6264200</item>
         <item>-6477300</item>
-        <item>-6644799</item>
         <item>9689400</item>
         <item>9684900</item>
         <item>9682100</item>
@@ -4941,7 +4684,6 @@
         <item>9692100</item>
         <item>9692800</item>
         <item>9692000</item>
-        <item>9689400</item>
         <item>1220200</item>
         <item>2225000</item>
         <item>2981400</item>
@@ -4997,7 +4739,6 @@
         <item>1049300</item>
         <item>1047300</item>
         <item>1014700</item>
-        <item>901800</item>
         <item>-860200</item>
         <item>-817400</item>
         <item>-753000</item>
@@ -5027,7 +4768,6 @@
         <item>-15976900</item>
         <item>-15771100</item>
         <item>-15732200</item>
-        <item>-15788200</item>
         <item>-16100200</item>
         <item>-16103800</item>
         <item>-16110600</item>
@@ -5042,7 +4782,6 @@
         <item>-16096600</item>
         <item>-16096900</item>
         <item>-16099500</item>
-        <item>-16100200</item>
         <item>-16311400</item>
         <item>-16319700</item>
         <item>-16541300</item>
@@ -5054,7 +4793,6 @@
         <item>-16307499</item>
         <item>-16304600</item>
         <item>-16304800</item>
-        <item>-16311400</item>
         <item>-7308300</item>
         <item>-6721299</item>
         <item>-6946800</item>
@@ -5064,12 +4802,10 @@
         <item>-10941900</item>
         <item>-10937300</item>
         <item>-10922800</item>
-        <item>-10944400</item>
         <item>-8075900</item>
         <item>-8081800</item>
         <item>-8083700</item>
         <item>-8077300</item>
-        <item>-8075900</item>
         <item>1603000</item>
         <item>990499</item>
         <item>983300</item>
@@ -5084,7 +4820,6 @@
         <item>1569000</item>
         <item>1619400</item>
         <item>1614500</item>
-        <item>1603000</item>
         <item>7445600</item>
         <item>10013100</item>
         <item>11233700</item>
@@ -5113,7 +4848,6 @@
         <item>-8365600</item>
         <item>-8255200</item>
         <item>-8290100</item>
-        <item>-8707400</item>
         <item>-7773800</item>
         <item>-7413800</item>
         <item>-7814900</item>
@@ -5132,7 +4866,6 @@
         <item>-2315500</item>
         <item>-2348000</item>
         <item>-2439700</item>
-        <item>-2470100</item>
         <item>-6864300</item>
         <item>-6882299</item>
         <item>-6895399</item>
@@ -5143,7 +4876,6 @@
         <item>-6882299</item>
         <item>-6864100</item>
         <item>-6864100</item>
-        <item>-6864300</item>
         <item>10568400</item>
         <item>10571300</item>
         <item>10566600</item>
@@ -5151,7 +4883,6 @@
         <item>10553400</item>
         <item>10555200</item>
         <item>10560600</item>
-        <item>10568400</item>
         <item>3296300</item>
         <item>3270400</item>
         <item>3240200</item>
@@ -5162,7 +4893,6 @@
         <item>3456199</item>
         <item>3408600</item>
         <item>3360300</item>
-        <item>3296300</item>
         <item>1252200</item>
         <item>1349800</item>
         <item>1433300</item>
@@ -5204,7 +4934,6 @@
         <item>4341800</item>
         <item>4325900</item>
         <item>4296700</item>
-        <item>4194700</item>
         <item>807300</item>
         <item>872800</item>
         <item>1150400</item>
@@ -5223,7 +4952,6 @@
         <item>-6130300</item>
         <item>-6124200</item>
         <item>-6125900</item>
-        <item>-6134400</item>
         <item>-7164300</item>
         <item>-7164800</item>
         <item>-7201100</item>
@@ -5239,7 +4967,6 @@
         <item>-6869900</item>
         <item>-6832400</item>
         <item>-6856999</item>
-        <item>-7164300</item>
         <item>-866799</item>
         <item>581300</item>
         <item>1199800</item>
@@ -5263,7 +4990,6 @@
         <item>-7518700</item>
         <item>-7555800</item>
         <item>-7604300</item>
-        <item>-7901500</item>
         <item>-8968600</item>
         <item>-9050000</item>
         <item>-9138000</item>
@@ -5276,7 +5002,6 @@
         <item>-8993600</item>
         <item>-8924200</item>
         <item>-8962600</item>
-        <item>-8968600</item>
         <item>2176500</item>
         <item>2735100</item>
         <item>2781900</item>
@@ -5300,7 +5025,6 @@
         <item>3665800</item>
         <item>3665900</item>
         <item>3400000</item>
-        <item>3355299</item>
         <item>-1705099</item>
         <item>-1710400</item>
         <item>-1695700</item>
@@ -5311,7 +5035,6 @@
         <item>-866799</item>
         <item>-866799</item>
         <item>-1300100</item>
-        <item>-1705099</item>
         <item>4270200</item>
         <item>3656000</item>
         <item>3643399</item>
@@ -5321,7 +5044,6 @@
         <item>4297700</item>
         <item>4313700</item>
         <item>4282500</item>
-        <item>4270200</item>
         <item>-740200</item>
         <item>-603400</item>
         <item>-296900</item>
@@ -5342,7 +5064,6 @@
         <item>-1391700</item>
         <item>-1433600</item>
         <item>-1559900</item>
-        <item>-1797800</item>
         <item>3299799</item>
         <item>3531600</item>
         <item>3594000</item>
@@ -5383,7 +5104,6 @@
         <item>18000000</item>
         <item>17995300</item>
         <item>17979000</item>
-        <item>17974200</item>
         <item>-17884800</item>
         <item>-17988300</item>
         <item>-18000000</item>
@@ -5398,7 +5118,6 @@
         <item>-17823000</item>
         <item>-17874700</item>
         <item>-17875100</item>
-        <item>-17884800</item>
         <item>-5919200</item>
         <item>-6094000</item>
         <item>-6134700</item>
@@ -5408,7 +5127,6 @@
         <item>-5794400</item>
         <item>-5774200</item>
         <item>-5771800</item>
-        <item>-5919200</item>
         <item>15496700</item>
         <item>15345599</item>
         <item>15346000</item>
@@ -5421,7 +5139,6 @@
         <item>16303299</item>
         <item>16303500</item>
         <item>16300100</item>
-        <item>15496700</item>
         <item>13805600</item>
         <item>13811900</item>
         <item>13814900</item>
@@ -5429,7 +5146,6 @@
         <item>14052600</item>
         <item>14053000</item>
         <item>14051700</item>
-        <item>13805600</item>
         <item>14930000</item>
         <item>14702500</item>
         <item>14702900</item>
@@ -5438,7 +5154,6 @@
         <item>15234299</item>
         <item>15274500</item>
         <item>15273300</item>
-        <item>14930000</item>
         <item>14446199</item>
         <item>14384500</item>
         <item>14383600</item>
@@ -5448,11 +5163,9 @@
         <item>14637899</item>
         <item>14638300</item>
         <item>14638100</item>
-        <item>14446199</item>
         <item>15479400</item>
         <item>15480699</item>
         <item>15480300</item>
-        <item>15479400</item>
         <item>-667100</item>
         <item>-686900</item>
         <item>-768800</item>
@@ -5462,7 +5175,6 @@
         <item>-652600</item>
         <item>-630700</item>
         <item>-625700</item>
-        <item>-667100</item>
         <item>-179200</item>
         <item>-1600</item>
         <item>201600</item>
@@ -5498,7 +5210,6 @@
         <item>97900</item>
         <item>25700</item>
         <item>-520899</item>
-        <item>-634500</item>
         <item>3293399</item>
         <item>3275500</item>
         <item>3276000</item>
@@ -5507,7 +5218,6 @@
         <item>3391700</item>
         <item>3389300</item>
         <item>3303799</item>
-        <item>3293399</item>
         <item>-6170900</item>
         <item>-6180200</item>
         <item>-6166100</item>
@@ -5516,7 +5226,6 @@
         <item>-6138200</item>
         <item>-6137900</item>
         <item>-6163800</item>
-        <item>-6170900</item>
         <item>4154800</item>
         <item>4182200</item>
         <item>4375100</item>
@@ -5544,7 +5253,6 @@
         <item>-215700</item>
         <item>-234200</item>
         <item>-236700</item>
-        <item>-236900</item>
         <item>-209200</item>
         <item>-310600</item>
         <item>-311100</item>
@@ -5559,12 +5267,10 @@
         <item>119900</item>
         <item>92900</item>
         <item>-198100</item>
-        <item>-209200</item>
         <item>-533900</item>
         <item>-534000</item>
         <item>-534600</item>
         <item>-536600</item>
-        <item>-533900</item>
         <item>-4806000</item>
         <item>-4391000</item>
         <item>-2138400</item>
@@ -5586,7 +5292,6 @@
         <item>-1379100</item>
         <item>-1384600</item>
         <item>-1414200</item>
-        <item>-1674700</item>
         <item>-1382900</item>
         <item>-1330100</item>
         <item>-883700</item>
@@ -5609,7 +5314,6 @@
         <item>-6100900</item>
         <item>-6119500</item>
         <item>-6128000</item>
-        <item>-6158500</item>
         <item>562100</item>
         <item>562300</item>
         <item>843500</item>
@@ -5618,7 +5322,6 @@
         <item>1133400</item>
         <item>1133500</item>
         <item>1133500</item>
-        <item>562100</item>
         <item>2033899</item>
         <item>2170200</item>
         <item>2413300</item>
@@ -5644,7 +5347,6 @@
         <item>-3577100</item>
         <item>-3578199</item>
         <item>-3602400</item>
-        <item>-3610700</item>
         <item>-2715000</item>
         <item>-2736700</item>
         <item>-2741800</item>
@@ -5658,7 +5360,6 @@
         <item>-2625200</item>
         <item>-2643900</item>
         <item>-2707500</item>
-        <item>-2715000</item>
         <item>-9215200</item>
         <item>-9223100</item>
         <item>-9178900</item>
@@ -5681,7 +5382,6 @@
         <item>14475700</item>
         <item>14467800</item>
         <item>14467500</item>
-        <item>14464300</item>
         <item>-1572800</item>
         <item>-1614900</item>
         <item>-1624500</item>
@@ -5693,7 +5393,6 @@
         <item>-1362700</item>
         <item>-1370800</item>
         <item>-1505500</item>
-        <item>-1572800</item>
         <item>-5924900</item>
         <item>-5882600</item>
         <item>-5649100</item>
@@ -5715,14 +5414,12 @@
         <item>11437700</item>
         <item>11435300</item>
         <item>11427500</item>
-        <item>11425600</item>
         <item>7349500</item>
         <item>7260299</item>
         <item>7258400</item>
         <item>7257800</item>
         <item>7358300</item>
         <item>7387699</item>
-        <item>7349500</item>
         <item>-8702800</item>
         <item>-8730900</item>
         <item>-8935600</item>
@@ -5737,7 +5434,6 @@
         <item>-8308900</item>
         <item>-8308799</item>
         <item>-8312900</item>
-        <item>-8702800</item>
         <item>1853400</item>
         <item>1648699</item>
         <item>1574100</item>
@@ -5748,7 +5444,6 @@
         <item>1636799</item>
         <item>1890299</item>
         <item>1944700</item>
-        <item>1853400</item>
         <item>-7387800</item>
         <item>-7436799</item>
         <item>-7448000</item>
@@ -5762,7 +5457,6 @@
         <item>-7169799</item>
         <item>-7173600</item>
         <item>-7175900</item>
-        <item>-7387800</item>
         <item>1611400</item>
         <item>1715800</item>
         <item>1819100</item>
@@ -5805,7 +5499,6 @@
         <item>13871700</item>
         <item>14100000</item>
         <item>14101900</item>
-        <item>14101900</item>
         <item>11893200</item>
         <item>12017100</item>
         <item>12287300</item>
@@ -5835,7 +5528,6 @@
         <item>12562100</item>
         <item>12555100</item>
         <item>12532700</item>
-        <item>12438800</item>
         <item>12558100</item>
         <item>12550300</item>
         <item>12540600</item>
@@ -5845,7 +5537,6 @@
         <item>12714400</item>
         <item>12682200</item>
         <item>12565800</item>
-        <item>12558100</item>
         <item>10385000</item>
         <item>10383900</item>
         <item>10294900</item>
@@ -5859,13 +5550,11 @@
         <item>10381200</item>
         <item>10383500</item>
         <item>10385200</item>
-        <item>10385000</item>
         <item>10227200</item>
         <item>10209600</item>
         <item>10215400</item>
         <item>10237400</item>
         <item>10237500</item>
-        <item>10227200</item>
         <item>-1061500</item>
         <item>-982199</item>
         <item>-871299</item>
@@ -5886,7 +5575,6 @@
         <item>3555899</item>
         <item>3547600</item>
         <item>3522600</item>
-        <item>3426400</item>
         <item>3490200</item>
         <item>3454300</item>
         <item>3426700</item>
@@ -5899,7 +5587,6 @@
         <item>3541599</item>
         <item>3514800</item>
         <item>3497800</item>
-        <item>3490200</item>
         <item>-481300</item>
         <item>-482500</item>
         <item>-483100</item>
@@ -5909,7 +5596,6 @@
         <item>-430800</item>
         <item>-446400</item>
         <item>-462399</item>
-        <item>-481300</item>
         <item>7217100</item>
         <item>7301900</item>
         <item>9383400</item>
@@ -5976,7 +5662,6 @@
         <item>-192500</item>
         <item>-192600</item>
         <item>-206199</item>
-        <item>-206400</item>
         <item>-7717900</item>
         <item>-7773999</item>
         <item>-7836900</item>
@@ -5987,7 +5672,6 @@
         <item>-7689700</item>
         <item>-7633700</item>
         <item>-7618300</item>
-        <item>-7717900</item>
         <item>3545500</item>
         <item>3507500</item>
         <item>3495900</item>
@@ -6013,7 +5697,6 @@
         <item>14581700</item>
         <item>14031400</item>
         <item>14029800</item>
-        <item>12899600</item>
         <item>12380500</item>
         <item>12375300</item>
         <item>12293400</item>
@@ -6026,7 +5709,6 @@
         <item>13133099</item>
         <item>13132300</item>
         <item>13126200</item>
-        <item>12380500</item>
         <item>14145500</item>
         <item>14128600</item>
         <item>14127699</item>
@@ -6035,11 +5717,9 @@
         <item>14223599</item>
         <item>14224000</item>
         <item>14147200</item>
-        <item>14145500</item>
         <item>15398599</item>
         <item>15397100</item>
         <item>15398500</item>
-        <item>15398599</item>
         <item>3920600</item>
         <item>3393399</item>
         <item>3391100</item>
@@ -6052,7 +5732,6 @@
         <item>4151500</item>
         <item>3940699</item>
         <item>3937700</item>
-        <item>3920600</item>
         <item>6936300</item>
         <item>7223099</item>
         <item>7383600</item>
@@ -6069,11 +5748,9 @@
         <item>1305400</item>
         <item>1307200</item>
         <item>1312700</item>
-        <item>1312300</item>
         <item>1181900</item>
         <item>1181500</item>
         <item>1181800</item>
-        <item>1181900</item>
         <item>10289700</item>
         <item>10287900</item>
         <item>10234900</item>
@@ -6088,7 +5765,6 @@
         <item>10754500</item>
         <item>10619100</item>
         <item>10292900</item>
-        <item>10289700</item>
         <item>-15716800</item>
         <item>-15755099</item>
         <item>-16040900</item>
@@ -6098,7 +5774,6 @@
         <item>-15924799</item>
         <item>-15731100</item>
         <item>-15717599</item>
-        <item>-15716800</item>
         <item>-17449200</item>
         <item>-17453600</item>
         <item>-17454200</item>
@@ -6111,7 +5786,6 @@
         <item>-17070800</item>
         <item>-17122600</item>
         <item>-17219400</item>
-        <item>-17449200</item>
         <item>17504500</item>
         <item>17497100</item>
         <item>17491200</item>
@@ -6124,14 +5798,12 @@
         <item>17268100</item>
         <item>17300600</item>
         <item>17504700</item>
-        <item>17504500</item>
         <item>-15588700</item>
         <item>-15593900</item>
         <item>-15497100</item>
         <item>-15489599</item>
         <item>-15490900</item>
         <item>-15584600</item>
-        <item>-15588700</item>
         <item>17684600</item>
         <item>17599800</item>
         <item>17596600</item>
@@ -6141,7 +5813,6 @@
         <item>17595500</item>
         <item>17644400</item>
         <item>17649200</item>
-        <item>17684600</item>
         <item>-15181100</item>
         <item>-15182700</item>
         <item>-15231500</item>
@@ -6150,12 +5821,10 @@
         <item>-15019900</item>
         <item>-15019200</item>
         <item>-15022300</item>
-        <item>-15181100</item>
         <item>16954300</item>
         <item>16952200</item>
         <item>16953100</item>
         <item>16954800</item>
-        <item>16954300</item>
         <item>4367200</item>
         <item>4365100</item>
         <item>4363800</item>
@@ -6166,7 +5835,6 @@
         <item>4454000</item>
         <item>4452100</item>
         <item>4372500</item>
-        <item>4367200</item>
         <item>-6260300</item>
         <item>-6284700</item>
         <item>-6286200</item>
@@ -6174,7 +5842,6 @@
         <item>-6272700</item>
         <item>-6257900</item>
         <item>-6254100</item>
-        <item>-6260300</item>
         <item>12418000</item>
         <item>12465000</item>
         <item>12508900</item>
@@ -6199,7 +5866,6 @@
         <item>12858500</item>
         <item>12682900</item>
         <item>12660300</item>
-        <item>12626900</item>
         <item>4770500</item>
         <item>4655300</item>
         <item>4719000</item>
@@ -6211,7 +5877,6 @@
         <item>4865400</item>
         <item>4865000</item>
         <item>4843100</item>
-        <item>4770500</item>
         <item>-8138300</item>
         <item>-8142100</item>
         <item>-8138500</item>
@@ -6220,7 +5885,6 @@
         <item>-7973600</item>
         <item>-7975199</item>
         <item>-8108600</item>
-        <item>-8138300</item>
         <item>5244600</item>
         <item>6858199</item>
         <item>8555900</item>
@@ -6267,13 +5931,11 @@
         <item>-6087700</item>
         <item>-6094000</item>
         <item>-6106800</item>
-        <item>-6106900</item>
         <item>953100</item>
         <item>963500</item>
         <item>948400</item>
         <item>952000</item>
         <item>948600</item>
-        <item>953100</item>
         <item>7983300</item>
         <item>8059099</item>
         <item>8132400</item>
@@ -6320,7 +5982,6 @@
         <item>2683600</item>
         <item>2578500</item>
         <item>2443700</item>
-        <item>2379500</item>
         <item>587500</item>
         <item>580900</item>
         <item>597200</item>
@@ -6367,12 +6028,10 @@
         <item>-115199</item>
         <item>-557000</item>
         <item>-866799</item>
-        <item>-1317200</item>
         <item>743900</item>
         <item>742300</item>
         <item>740900</item>
         <item>743100</item>
-        <item>743900</item>
         <item>2820800</item>
         <item>2815400</item>
         <item>2808900</item>
@@ -6388,7 +6047,6 @@
         <item>3009700</item>
         <item>2851500</item>
         <item>2842100</item>
-        <item>2820800</item>
         <item>1934700</item>
         <item>1923500</item>
         <item>1915100</item>
@@ -6403,13 +6061,11 @@
         <item>2034900</item>
         <item>2035300</item>
         <item>2007900</item>
-        <item>1934700</item>
         <item>-6301100</item>
         <item>-6315300</item>
         <item>-6302400</item>
         <item>-6297300</item>
         <item>-6297400</item>
-        <item>-6301100</item>
         <item>4322000</item>
         <item>4402800</item>
         <item>4518900</item>
@@ -6434,7 +6090,6 @@
         <item>17193500</item>
         <item>17217000</item>
         <item>16872400</item>
-        <item>16870700</item>
         <item>16738399</item>
         <item>16576200</item>
         <item>16218600</item>
@@ -6446,12 +6101,10 @@
         <item>17013700</item>
         <item>17013700</item>
         <item>16986100</item>
-        <item>16738399</item>
         <item>16098400</item>
         <item>16094700</item>
         <item>16098500</item>
         <item>16098900</item>
-        <item>16098400</item>
         <item>2045200</item>
         <item>2059600</item>
         <item>2098100</item>
@@ -6510,7 +6163,6 @@
         <item>11358100</item>
         <item>11359800</item>
         <item>11359300</item>
-        <item>11355400</item>
         <item>14521500</item>
         <item>14512100</item>
         <item>14520800</item>
@@ -6526,12 +6178,10 @@
         <item>14581899</item>
         <item>14575000</item>
         <item>14529000</item>
-        <item>14521500</item>
         <item>14489700</item>
         <item>14488700</item>
         <item>14489200</item>
         <item>14490199</item>
-        <item>14489700</item>
         <item>-6086900</item>
         <item>-6108200</item>
         <item>-6122700</item>
@@ -6541,7 +6191,6 @@
         <item>-6082500</item>
         <item>-6082600</item>
         <item>-6083900</item>
-        <item>-6086900</item>
         <item>-1205700</item>
         <item>-1648900</item>
         <item>-1652000</item>
@@ -6552,12 +6201,10 @@
         <item>-483399</item>
         <item>-533300</item>
         <item>-550000</item>
-        <item>-1205700</item>
         <item>-6219900</item>
         <item>-6214800</item>
         <item>-6216100</item>
         <item>-6224200</item>
-        <item>-6219900</item>
         <item>1440900</item>
         <item>1418900</item>
         <item>1418500</item>
@@ -6565,7 +6212,6 @@
         <item>1456400</item>
         <item>1454700</item>
         <item>1441400</item>
-        <item>1440900</item>
         <item>5753000</item>
         <item>5731000</item>
         <item>5731600</item>
@@ -6578,7 +6224,6 @@
         <item>5777900</item>
         <item>5773600</item>
         <item>5772700</item>
-        <item>5753000</item>
         <item>6343700</item>
         <item>6335800</item>
         <item>6329900</item>
@@ -6587,13 +6232,11 @@
         <item>6346000</item>
         <item>6350100</item>
         <item>6346900</item>
-        <item>6343700</item>
         <item>5668300</item>
         <item>5660300</item>
         <item>5659200</item>
         <item>5669800</item>
         <item>5670200</item>
-        <item>5668300</item>
         <item>7315400</item>
         <item>7322199</item>
         <item>7371700</item>
@@ -6611,7 +6254,6 @@
         <item>7299200</item>
         <item>7300199</item>
         <item>7300000</item>
-        <item>7292900</item>
         <item>3530500</item>
         <item>3507900</item>
         <item>3443099</item>
@@ -6626,7 +6268,6 @@
         <item>3587200</item>
         <item>3591899</item>
         <item>3581800</item>
-        <item>3530500</item>
         <item>-9222200</item>
         <item>-11475900</item>
         <item>-11829400</item>
@@ -6641,7 +6282,6 @@
         <item>-8674100</item>
         <item>-8672800</item>
         <item>-8730700</item>
-        <item>-9222200</item>
         <item>11057000</item>
         <item>10452800</item>
         <item>10449900</item>
@@ -6656,7 +6296,6 @@
         <item>11456500</item>
         <item>11362900</item>
         <item>11155400</item>
-        <item>11057000</item>
         <item>10009500</item>
         <item>10146600</item>
         <item>10185300</item>
@@ -6689,16 +6328,13 @@
         <item>16308600</item>
         <item>17136100</item>
         <item>17135900</item>
-        <item>16756899</item>
         <item>17208500</item>
         <item>17208300</item>
         <item>17208800</item>
         <item>17209000</item>
-        <item>17208500</item>
         <item>15833699</item>
         <item>15833400</item>
         <item>15833000</item>
-        <item>15833699</item>
         <item>16200</item>
         <item>61300</item>
         <item>694200</item>
@@ -6722,7 +6358,6 @@
         <item>16799700</item>
         <item>16798700</item>
         <item>16796300</item>
-        <item>16795100</item>
         <item>266400</item>
         <item>270700</item>
         <item>608800</item>
@@ -6744,7 +6379,6 @@
         <item>-8267900</item>
         <item>-8297199</item>
         <item>-8367200</item>
-        <item>-8393300</item>
         <item>602100</item>
         <item>568800</item>
         <item>342700</item>
@@ -6760,7 +6394,6 @@
         <item>722700</item>
         <item>721700</item>
         <item>706100</item>
-        <item>602100</item>
         <item>461300</item>
         <item>485500</item>
         <item>1165200</item>
@@ -6782,13 +6415,11 @@
         <item>16691000</item>
         <item>16694800</item>
         <item>16695100</item>
-        <item>16692800</item>
         <item>-16982900</item>
         <item>-16977500</item>
         <item>-16988000</item>
         <item>-16995000</item>
         <item>-16989100</item>
-        <item>-16982900</item>
         <item>16644800</item>
         <item>16590600</item>
         <item>17800200</item>
@@ -6803,7 +6434,6 @@
         <item>-17627300</item>
         <item>-17619200</item>
         <item>-17601100</item>
-        <item>-17616700</item>
         <item>16912200</item>
         <item>16904500</item>
         <item>16901600</item>
@@ -6813,7 +6443,6 @@
         <item>16924500</item>
         <item>16926000</item>
         <item>16924000</item>
-        <item>16912200</item>
         <item>-17855800</item>
         <item>-17856000</item>
         <item>-17843800</item>
@@ -6821,14 +6450,12 @@
         <item>-17789900</item>
         <item>-17788500</item>
         <item>-17855400</item>
-        <item>-17855800</item>
         <item>17878300</item>
         <item>17874900</item>
         <item>17873400</item>
         <item>17881100</item>
         <item>17881800</item>
         <item>17881100</item>
-        <item>17878300</item>
         <item>17473600</item>
         <item>17443600</item>
         <item>17326900</item>
@@ -6840,10 +6467,8 @@
         <item>17473500</item>
         <item>17474400</item>
         <item>17474500</item>
-        <item>17473600</item>
         <item>17857700</item>
         <item>17857300</item>
-        <item>17857700</item>
         <item>17857700</item>
         <item>5310900</item>
         <item>5274600</item>
@@ -6860,7 +6485,6 @@
         <item>5634800</item>
         <item>5502000</item>
         <item>5479700</item>
-        <item>5310900</item>
         <item>-8305200</item>
         <item>-8180200</item>
         <item>-8088800</item>
@@ -6891,7 +6515,6 @@
         <item>-14418400</item>
         <item>-14419000</item>
         <item>-14493199</item>
-        <item>-15134299</item>
         <item>-13865700</item>
         <item>-14004400</item>
         <item>-14005000</item>
@@ -6906,7 +6529,6 @@
         <item>-13879800</item>
         <item>-13861800</item>
         <item>-13862100</item>
-        <item>-13865700</item>
         <item>-13713100</item>
         <item>-14329700</item>
         <item>-14356299</item>
@@ -6920,7 +6542,6 @@
         <item>-13556600</item>
         <item>-13557800</item>
         <item>-13712600</item>
-        <item>-13713100</item>
         <item>-14303100</item>
         <item>-14409500</item>
         <item>-14411600</item>
@@ -6936,7 +6557,6 @@
         <item>-14009200</item>
         <item>-14009700</item>
         <item>-14011600</item>
-        <item>-14303100</item>
         <item>-14349300</item>
         <item>-14432600</item>
         <item>-14436699</item>
@@ -6947,14 +6567,12 @@
         <item>-14759000</item>
         <item>-14348800</item>
         <item>-14349000</item>
-        <item>-14349300</item>
         <item>-14950600</item>
         <item>-15280200</item>
         <item>-15282200</item>
         <item>-15280800</item>
         <item>-14943700</item>
         <item>-14944800</item>
-        <item>-14950600</item>
         <item>-13448300</item>
         <item>-13496000</item>
         <item>-13506100</item>
@@ -6965,12 +6583,10 @@
         <item>-13631100</item>
         <item>-13445200</item>
         <item>-13446000</item>
-        <item>-13448300</item>
         <item>-13880200</item>
         <item>-13884000</item>
         <item>-13882000</item>
         <item>-13879200</item>
-        <item>-13880200</item>
         <item>-15463000</item>
         <item>-15472500</item>
         <item>-15472399</item>
@@ -6980,13 +6596,11 @@
         <item>-15452000</item>
         <item>-15450500</item>
         <item>-15462100</item>
-        <item>-15463000</item>
         <item>-15471799</item>
         <item>-15472300</item>
         <item>-15470100</item>
         <item>-15469300</item>
         <item>-15469100</item>
-        <item>-15471799</item>
         <item>14102099</item>
         <item>14112100</item>
         <item>15366900</item>
@@ -6999,7 +6613,6 @@
         <item>15947500</item>
         <item>15946799</item>
         <item>15949300</item>
-        <item>15947500</item>
         <item>11577300</item>
         <item>11717600</item>
         <item>12540000</item>
@@ -7019,7 +6632,6 @@
         <item>12550000</item>
         <item>12547200</item>
         <item>12542000</item>
-        <item>11945800</item>
         <item>6087300</item>
         <item>6161800</item>
         <item>6803600</item>
@@ -7052,7 +6664,6 @@
         <item>-5612600</item>
         <item>-5612600</item>
         <item>-5615200</item>
-        <item>-5617500</item>
         <item>-13008800</item>
         <item>-13012299</item>
         <item>-13075000</item>
@@ -7060,7 +6671,6 @@
         <item>-12478100</item>
         <item>-12477900</item>
         <item>-12478900</item>
-        <item>-13008800</item>
         <item>-6793300</item>
         <item>-6652900</item>
         <item>-6622499</item>
@@ -7083,7 +6693,6 @@
         <item>-693100</item>
         <item>-700200</item>
         <item>-739300</item>
-        <item>-786900</item>
         <item>-2515800</item>
         <item>-2875300</item>
         <item>-2883500</item>
@@ -7093,7 +6702,6 @@
         <item>-2514900</item>
         <item>-2513400</item>
         <item>-2502200</item>
-        <item>-2515800</item>
         <item>-1603000</item>
         <item>-1603800</item>
         <item>-1726599</item>
@@ -7101,7 +6709,6 @@
         <item>-1627799</item>
         <item>-1627499</item>
         <item>-1585700</item>
-        <item>-1603000</item>
         <item>-3119300</item>
         <item>-3124800</item>
         <item>-3126500</item>
@@ -7110,7 +6717,6 @@
         <item>-3110600</item>
         <item>-3108300</item>
         <item>-3112400</item>
-        <item>-3119300</item>
         <item>13231100</item>
         <item>13194999</item>
         <item>13222500</item>
@@ -7119,11 +6725,9 @@
         <item>13472100</item>
         <item>13464700</item>
         <item>13459600</item>
-        <item>13231100</item>
         <item>13112400</item>
         <item>13112000</item>
         <item>13112700</item>
-        <item>13112400</item>
         <item>-6167100</item>
         <item>-5999800</item>
         <item>-5935100</item>
@@ -7154,7 +6758,6 @@
         <item>5161300</item>
         <item>5136500</item>
         <item>5131400</item>
-        <item>5109900</item>
         <item>5577400</item>
         <item>5548400</item>
         <item>5533900</item>
@@ -7165,7 +6768,6 @@
         <item>5564700</item>
         <item>5583500</item>
         <item>5580300</item>
-        <item>5577400</item>
         <item>2077100</item>
         <item>2286700</item>
         <item>2417300</item>
@@ -7210,13 +6812,11 @@
         <item>-17551800</item>
         <item>-16899700</item>
         <item>-17223000</item>
-        <item>-17310800</item>
         <item>1963900</item>
         <item>1987600</item>
         <item>2017800</item>
         <item>2024400</item>
         <item>2027400</item>
-        <item>1963900</item>
         <item>2888400</item>
         <item>2889700</item>
         <item>2937100</item>
@@ -7257,7 +6857,6 @@
         <item>16985000</item>
         <item>16985200</item>
         <item>16884700</item>
-        <item>16881800</item>
         <item>5625800</item>
         <item>5273600</item>
         <item>5272600</item>
@@ -7269,7 +6868,6 @@
         <item>5592300</item>
         <item>5629300</item>
         <item>5628800</item>
-        <item>5625800</item>
         <item>5113200</item>
         <item>4772100</item>
         <item>4649300</item>
@@ -7284,7 +6882,6 @@
         <item>5118600</item>
         <item>5117800</item>
         <item>5115200</item>
-        <item>5113200</item>
         <item>2670300</item>
         <item>2369600</item>
         <item>2300200</item>
@@ -7300,7 +6897,6 @@
         <item>3858200</item>
         <item>3615999</item>
         <item>3410700</item>
-        <item>2670300</item>
         <item>1121200</item>
         <item>1280900</item>
         <item>1639699</item>
@@ -7321,19 +6917,16 @@
         <item>10407400</item>
         <item>10404300</item>
         <item>10385200</item>
-        <item>10373800</item>
         <item>-575400</item>
         <item>-579000</item>
         <item>-577300</item>
         <item>-568800</item>
         <item>-563600</item>
         <item>-574600</item>
-        <item>-575400</item>
         <item>-1439400</item>
         <item>-1442000</item>
         <item>-1437800</item>
         <item>-1429400</item>
-        <item>-1439400</item>
         <item>-989100</item>
         <item>-993500</item>
         <item>-1001900</item>
@@ -7343,7 +6936,6 @@
         <item>-1224800</item>
         <item>-989700</item>
         <item>-987900</item>
-        <item>-989100</item>
         <item>1347600</item>
         <item>1356300</item>
         <item>1432700</item>
@@ -7377,14 +6969,12 @@
         <item>3026000</item>
         <item>2870600</item>
         <item>2868400</item>
-        <item>2663400</item>
         <item>-898199</item>
         <item>-907700</item>
         <item>-838500</item>
         <item>-816000</item>
         <item>-794400</item>
         <item>-798200</item>
-        <item>-898199</item>
         <item>1684300</item>
         <item>1770900</item>
         <item>1864600</item>
@@ -7416,7 +7006,6 @@
         <item>1240800</item>
         <item>1248700</item>
         <item>1251400</item>
-        <item>1245300</item>
         <item>-1235900</item>
         <item>-1671699</item>
         <item>-1678900</item>
@@ -7432,7 +7021,6 @@
         <item>-1135700</item>
         <item>-1135100</item>
         <item>-1138400</item>
-        <item>-1235900</item>
         <item>4155899</item>
         <item>4099400</item>
         <item>4099199</item>
@@ -7448,7 +7036,6 @@
         <item>4796500</item>
         <item>4668700</item>
         <item>4601000</item>
-        <item>4155899</item>
         <item>-5803100</item>
         <item>-5598700</item>
         <item>-5450800</item>
@@ -7486,7 +7073,6 @@
         <item>743300</item>
         <item>674500</item>
         <item>653100</item>
-        <item>652100</item>
         <item>-8790000</item>
         <item>-8846900</item>
         <item>-8880800</item>
@@ -7500,7 +7086,6 @@
         <item>-8770800</item>
         <item>-8769200</item>
         <item>-8772100</item>
-        <item>-8790000</item>
         <item>-6304300</item>
         <item>-6311600</item>
         <item>-6313900</item>
@@ -7508,7 +7093,6 @@
         <item>-6301600</item>
         <item>-6301500</item>
         <item>-6301500</item>
-        <item>-6304300</item>
         <item>3586399</item>
         <item>3559500</item>
         <item>3607800</item>
@@ -7549,7 +7133,6 @@
         <item>-7113200</item>
         <item>-7109300</item>
         <item>-7108300</item>
-        <item>-7124700</item>
         <item>1363300</item>
         <item>1408300</item>
         <item>1550600</item>
@@ -7580,7 +7163,6 @@
         <item>7022100</item>
         <item>6985800</item>
         <item>6892300</item>
-        <item>6877300</item>
         <item>5180700</item>
         <item>5038100</item>
         <item>5016800</item>
@@ -7591,7 +7173,6 @@
         <item>5231700</item>
         <item>5230300</item>
         <item>5221900</item>
-        <item>5180700</item>
         <item>7753700</item>
         <item>7751100</item>
         <item>7751000</item>
@@ -7599,28 +7180,23 @@
         <item>7757800</item>
         <item>7759600</item>
         <item>7754900</item>
-        <item>7753700</item>
         <item>4037200</item>
         <item>3972300</item>
         <item>3973400</item>
         <item>4038700</item>
         <item>4037800</item>
-        <item>4037200</item>
         <item>4730000</item>
         <item>4728500</item>
         <item>4737300</item>
         <item>4737900</item>
         <item>4737700</item>
-        <item>4730000</item>
         <item>4275100</item>
         <item>4269900</item>
         <item>4273200</item>
-        <item>4275100</item>
         <item>5452600</item>
         <item>5452200</item>
         <item>5451700</item>
         <item>5452800</item>
-        <item>5452600</item>
         <item>64600</item>
         <item>58900</item>
         <item>52000</item>
@@ -7663,7 +7239,6 @@
         <item>-17118200</item>
         <item>-17119600</item>
         <item>-17120000</item>
-        <item>-17120600</item>
         <item>12427800</item>
         <item>12413500</item>
         <item>12404500</item>
@@ -7675,7 +7250,6 @@
         <item>12701400</item>
         <item>12648000</item>
         <item>12509000</item>
-        <item>12427800</item>
         <item>5302900</item>
         <item>6262800</item>
         <item>6309900</item>
@@ -7706,7 +7280,6 @@
         <item>-17390400</item>
         <item>-17401100</item>
         <item>-17490900</item>
-        <item>-17620200</item>
         <item>-17379100</item>
         <item>-17564100</item>
         <item>-17568000</item>
@@ -7714,7 +7287,6 @@
         <item>-17375500</item>
         <item>-17373700</item>
         <item>-17375100</item>
-        <item>-17379100</item>
         <item>2623100</item>
         <item>2962900</item>
         <item>3615100</item>
@@ -7730,7 +7302,6 @@
         <item>-6049200</item>
         <item>-6099100</item>
         <item>-6116100</item>
-        <item>-6193000</item>
         <item>17947200</item>
         <item>17946800</item>
         <item>17631900</item>
@@ -7745,7 +7316,6 @@
         <item>17987100</item>
         <item>17947700</item>
         <item>17947500</item>
-        <item>17947200</item>
         <item>11673500</item>
         <item>11672300</item>
         <item>11671200</item>
@@ -7759,7 +7329,6 @@
         <item>12208400</item>
         <item>12161500</item>
         <item>12160800</item>
-        <item>11673500</item>
         <item>2973300</item>
         <item>3083700</item>
         <item>3652200</item>
@@ -7800,7 +7369,6 @@
         <item>16661500</item>
         <item>16662600</item>
         <item>16665000</item>
-        <item>16665700</item>
         <item>-16209700</item>
         <item>-16210800</item>
         <item>-16210499</item>
@@ -7808,24 +7376,20 @@
         <item>-16205500</item>
         <item>-16204100</item>
         <item>-16204700</item>
-        <item>-16209700</item>
         <item>-17739600</item>
         <item>-17738700</item>
         <item>-17736400</item>
         <item>-17732700</item>
         <item>-17732300</item>
         <item>-17733200</item>
-        <item>-17739600</item>
         <item>-7500199</item>
         <item>-7501800</item>
         <item>-7502600</item>
         <item>-7500600</item>
-        <item>-7500199</item>
         <item>-15998700</item>
         <item>-16001300</item>
         <item>-16000299</item>
         <item>-15998500</item>
-        <item>-15998700</item>
         <item>-16954600</item>
         <item>-16954700</item>
         <item>-16951800</item>
@@ -7833,14 +7397,12 @@
         <item>-16948700</item>
         <item>-16948700</item>
         <item>-16952000</item>
-        <item>-16954600</item>
         <item>-17648500</item>
         <item>-17662300</item>
         <item>-17661600</item>
         <item>-17661300</item>
         <item>-17647000</item>
         <item>-17647400</item>
-        <item>-17648500</item>
         <item>-12045100</item>
         <item>-9742600</item>
         <item>-8037699</item>
@@ -7870,7 +7432,6 @@
         <item>-15508099</item>
         <item>-15480699</item>
         <item>-15497800</item>
-        <item>-15567700</item>
         <item>-17913100</item>
         <item>-17914800</item>
         <item>-17906000</item>
@@ -7879,7 +7440,6 @@
         <item>-17427500</item>
         <item>-17414200</item>
         <item>-17295400</item>
-        <item>-17913100</item>
         <item>17838200</item>
         <item>17730800</item>
         <item>17335000</item>
@@ -7889,7 +7449,6 @@
         <item>17817900</item>
         <item>17835600</item>
         <item>17837600</item>
-        <item>17838200</item>
         <item>17923600</item>
         <item>17861600</item>
         <item>17844400</item>
@@ -7898,12 +7457,10 @@
         <item>17970400</item>
         <item>17977200</item>
         <item>17947300</item>
-        <item>17923600</item>
         <item>-17174100</item>
         <item>-17174000</item>
         <item>-17172200</item>
         <item>-17172700</item>
-        <item>-17174100</item>
         <item>-5843300</item>
         <item>-5841800</item>
         <item>-5616000</item>
@@ -7925,14 +7482,12 @@
         <item>7104000</item>
         <item>7124400</item>
         <item>7314900</item>
-        <item>6778700</item>
         <item>1265500</item>
         <item>1244800</item>
         <item>1245100</item>
         <item>1245800</item>
         <item>1264900</item>
         <item>1266100</item>
-        <item>1265500</item>
         <item>-6137900</item>
         <item>-6138500</item>
         <item>-6146100</item>
@@ -7942,7 +7497,6 @@
         <item>-6112700</item>
         <item>-6113700</item>
         <item>-6116800</item>
-        <item>-6137900</item>
         <item>-6685299</item>
         <item>-6554600</item>
         <item>-6343500</item>
@@ -7966,7 +7520,6 @@
         <item>-6447300</item>
         <item>-6456500</item>
         <item>-6459099</item>
-        <item>-6462600</item>
         <item>-6490400</item>
         <item>-6508499</item>
         <item>-6507500</item>
@@ -7979,7 +7532,6 @@
         <item>-6466100</item>
         <item>-6456500</item>
         <item>-6473999</item>
-        <item>-6490400</item>
         <item>10481900</item>
         <item>10655900</item>
         <item>10895000</item>
@@ -8000,20 +7552,17 @@
         <item>17023800</item>
         <item>17023000</item>
         <item>17020900</item>
-        <item>16943900</item>
         <item>16986900</item>
         <item>16978000</item>
         <item>16974200</item>
         <item>16977100</item>
         <item>16990400</item>
-        <item>16986900</item>
         <item>-17804300</item>
         <item>-17815500</item>
         <item>-17818100</item>
         <item>-17620100</item>
         <item>-17616200</item>
         <item>-17620600</item>
-        <item>-17804300</item>
         <item>-17140800</item>
         <item>-17176500</item>
         <item>-17191700</item>
@@ -8023,7 +7572,6 @@
         <item>-17158300</item>
         <item>-17144000</item>
         <item>-17141400</item>
-        <item>-17140800</item>
         <item>-17140800</item>
         <item>2007900</item>
         <item>2033899</item>
@@ -8058,7 +7606,6 @@
         <item>4529700</item>
         <item>4521900</item>
         <item>4521600</item>
-        <item>4519400</item>
         <item>1645200</item>
         <item>1840100</item>
         <item>1964999</item>
@@ -8076,7 +7623,6 @@
         <item>3798299</item>
         <item>3797900</item>
         <item>3791299</item>
-        <item>3783500</item>
         <item>2212100</item>
         <item>2425000</item>
         <item>2591900</item>

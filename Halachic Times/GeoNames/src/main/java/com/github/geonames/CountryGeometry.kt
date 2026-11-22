@@ -56,7 +56,7 @@ class CountryGeometry(
     private fun findMainVertices(boundary: Polygon, centroid: Point2D, vertexCount: Int): IntArray {
         val n = boundary.npoints
         if (n <= vertexCount) {
-            return IntArray(n) { it }
+            return trim(boundary, IntArray(n) { it })
         }
 
         val indexes = IntArray(vertexCount) { -1 }
@@ -126,7 +126,7 @@ class CountryGeometry(
             }
         }
 
-        return indexes.filter { it >= 0 }.toIntArray()
+        return trim(boundary, indexes.filter { it >= 0 }.toIntArray())
     }
 
     private fun setVertices(vertices: IntArray): Polygon {
@@ -139,6 +139,24 @@ class CountryGeometry(
             )
         }
         return p
+    }
+
+    // Remove the last point if it is a duplicate of the first point.
+    private fun trim(boundary: Polygon, indexes: IntArray): IntArray {
+        if (indexes.size < 2) return indexes
+
+        val firstIndex = indexes[0]
+        val firstX = boundary.xpoints[firstIndex]
+        val firstY = boundary.ypoints[firstIndex]
+        val lastIndex = indexes[indexes.lastIndex]
+        val lastX = boundary.xpoints[lastIndex]
+        val lastY = boundary.ypoints[lastIndex]
+
+        if (firstX == lastX && firstY == lastY) {
+            return indexes.copyOfRange(0, indexes.lastIndex)
+        }
+
+        return indexes
     }
 
     companion object {
