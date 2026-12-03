@@ -123,14 +123,12 @@ class CandlesFragment : Fragment() {
                 )
 
                 // Only show relevant candles.
-                run {
-                    var i = 0
-                    while (i < candlesCount) {
-                        candleViews!![i].visibility = View.VISIBLE
-                        i++
-                    }
+                var i = 0
+                while (i < candlesCount) {
+                    candleViews[i].visibility = View.VISIBLE
+                    i++
                 }
-                var i = candlesCount
+                i = candlesCount
                 while (i < 8) {
                     candleViews[i].visibility = View.INVISIBLE
                     i++
@@ -182,6 +180,12 @@ class CandlesFragment : Fragment() {
         val at = candles.whenCandles
         val holidayToday = candles.holidayToday
         val holidayTomorrow = candles.holidayTomorrow
-        return if (at == CandleData.BEFORE_SUNSET) (if (holidayTomorrow == SHABBATH) holidayTomorrow else holidayToday) else holidayTomorrow
+        if (at == CandleData.BEFORE_SUNSET) {
+            if (holidayTomorrow == SHABBATH || holidayTomorrow == JewishCalendar.CHANUKAH) {
+                return holidayTomorrow
+            }
+            return holidayToday
+        }
+        return holidayTomorrow
     }
 }
