@@ -19,7 +19,6 @@ android {
     defaultConfig {
         applicationId = "net.sf.times"
         minSdk = libs.versions.android.minSdk.toInt()
-        targetSdk = libs.versions.android.targetSdk.toInt()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         versionCode = versionMajor * 100 + versionMinor
         versionName = "${versionMajor}.${versionMinor}"

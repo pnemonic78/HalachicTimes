@@ -14,7 +14,6 @@ android {
     defaultConfig {
         applicationId = "net.sf.times.compass.bahai"
         minSdk = libs.versions.android.minSdk.toInt()
-        targetSdk = libs.versions.android.targetSdk.toInt()
         versionCode = versionMajor * 100 + versionMinor
         versionName = "${versionMajor}.${versionMinor}"
     }

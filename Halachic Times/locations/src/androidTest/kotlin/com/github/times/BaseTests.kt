@@ -9,7 +9,7 @@ import org.junit.Before
 
 abstract class BaseTests {
 
-    protected val context: Context = ApplicationProvider.getApplicationContext<Context?>().applicationContext
+    protected val context: Context = ApplicationProvider.getApplicationContext<Context>().applicationContext
         .apply { applyLocale(Locale.US) }
 
     @Before
