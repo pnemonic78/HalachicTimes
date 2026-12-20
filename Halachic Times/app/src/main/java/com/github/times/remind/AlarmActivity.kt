@@ -78,6 +78,7 @@ class AlarmActivity<P : ZmanimPreferences> : InsetsActivity(), ThemeCallbacks<P>
         requestWindowFeature(Window.FEATURE_NO_TITLE)
         onPreCreate()
         super.onCreate(savedInstanceState)
+        themePreferences.onCreate(this)
 
         onBackPressedDispatcher.addCallback(this) {
             handleBackPressed()

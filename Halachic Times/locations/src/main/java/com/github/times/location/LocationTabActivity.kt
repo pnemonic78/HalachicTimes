@@ -81,6 +81,7 @@ abstract class LocationTabActivity<P : ThemePreferences> : InsetsActivity(),
     override fun onCreate(savedInstanceState: Bundle?) {
         onPreCreate()
         super.onCreate(savedInstanceState)
+        themePreferences.onCreate(this)
 
         val binding = LocationsBinding.inflate(layoutInflater)
         this.binding = binding

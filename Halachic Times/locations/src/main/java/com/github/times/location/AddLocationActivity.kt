@@ -111,6 +111,7 @@ open class AddLocationActivity<P : ThemePreferences> : InsetsActivity(),
     public override fun onCreate(savedInstanceState: Bundle?) {
         onPreCreate()
         super.onCreate(savedInstanceState)
+        themePreferences.onCreate(this)
 
         val actionBar = supportActionBar
         actionBar?.setDisplayHomeAsUpEnabled(true)

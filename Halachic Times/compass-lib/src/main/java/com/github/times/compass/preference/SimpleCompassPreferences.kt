@@ -15,7 +15,9 @@
  */
 package com.github.times.compass.preference
 
+import android.app.Activity
 import android.content.Context
+import androidx.core.view.WindowCompat
 import com.github.preference.SimpleThemePreferences
 import com.github.preference.ThemePreferences.Values.THEME_DARK
 import com.github.preference.ThemePreferences.Values.THEME_LIGHT
@@ -73,6 +75,11 @@ open class SimpleCompassPreferences(context: Context) : SimpleThemePreferences(c
             THEME_LIGHT -> R.style.Theme_CompassApp_Light
             else -> R.style.Theme_CompassApp_DayNight
         }
+    }
+
+    override fun onCreate(activity: Activity) {
+        val window = activity.window
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightNavigationBars = !isDarkTheme
     }
 
     companion object {

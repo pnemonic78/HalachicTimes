@@ -15,6 +15,7 @@
  */
 package com.github.times.preference
 
+import android.app.Activity
 import android.content.Context
 import android.media.AudioManager
 import android.net.Uri
@@ -22,6 +23,7 @@ import android.text.format.DateUtils
 import androidx.annotation.StyleRes
 import androidx.core.content.edit
 import androidx.core.net.toUri
+import androidx.core.view.WindowCompat
 import com.github.content.isNightMode
 import com.github.media.RingtoneManager
 import com.github.preference.LocalePreferences
@@ -791,6 +793,11 @@ open class SimpleZmanimPreferences(context: Context) : SimplePreferences(context
             KEY_YEAR_FINAL,
             context.resources.getBoolean(R.bool.year_final_defaultValue)
         )
+
+    override fun onCreate(activity: Activity) {
+        val window = activity.window
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightNavigationBars = !isDarkTheme
+    }
 
     companion object {
         @StyleRes

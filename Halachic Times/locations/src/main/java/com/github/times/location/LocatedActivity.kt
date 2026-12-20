@@ -106,6 +106,8 @@ abstract class LocatedActivity<P : ThemePreferences> : InsetsActivity(),
     override fun onCreate(savedInstanceState: Bundle?) {
         onPreCreate()
         super.onCreate(savedInstanceState)
+        themePreferences.onCreate(this)
+
         val location = LocationData.from(intent, EXTRA_LOCATION)
         if (location != null) {
             locations.setLocation(location)
