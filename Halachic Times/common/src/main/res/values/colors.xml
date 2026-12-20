@@ -7,7 +7,4 @@
     <color name="bright_foreground_light_disabled">@color/black_x80</color>
     <color name="bright_foreground_dark_inverse">@color/bright_foreground_light</color>
     <color name="bright_foreground_light_inverse">@color/bright_foreground_dark</color>
-
-    <!-- Icons. -->
-    <color name="icon_tint">@color/black_xC0</color>
 </resources>
