@@ -78,6 +78,9 @@ open class ZmanimWidget : ZmanimAppWidget() {
         val items = mutableListOf<ZmanimItem>()
         // Ignore duplicates.
         val itemsAdded = mutableSetOf<Int>()
+        var positionToday = -1
+        var positionTomorrow = -1
+        var positionOvermorrow = -1
         var item: ZmanimItem?
         var position = 0
         while (position < countToday) {
@@ -85,6 +88,29 @@ open class ZmanimWidget : ZmanimAppWidget() {
             if (item.isNullOrEmptyOrElapsed()) {
                 position++
                 continue
+            }
+            if (positionToday < 0 && jewishDateToday == item.jewishDate) {
+                positionToday = position
+                bindViewsHeader(
+                    context,
+                    adapterToday,
+                    items,
+                    jewishDateToday,
+                    holidayToday,
+                    candlesToday,
+                    omerToday
+                )
+            } else if (positionTomorrow < 0 && jewishDateTomorrow == item.jewishDate) {
+                positionTomorrow = position
+                bindViewsHeader(
+                    context,
+                    adapterTomorrow,
+                    items,
+                    jewishDateTomorrow,
+                    holidayTomorrow,
+                    candlesTomorrow,
+                    omerTomorrow
+                )
             }
             items.add(item)
             itemsAdded.add(item.titleId)
@@ -100,62 +126,33 @@ open class ZmanimWidget : ZmanimAppWidget() {
             if (itemsAdded.contains(item.titleId)) {
                 break
             }
+            if (positionTomorrow < 0 && jewishDateTomorrow == item.jewishDate) {
+                positionTomorrow = position
+                bindViewsHeader(
+                    context,
+                    adapterTomorrow,
+                    items,
+                    jewishDateTomorrow,
+                    holidayTomorrow,
+                    candlesTomorrow,
+                    omerTomorrow
+                )
+            } else if (positionOvermorrow < 0 && jewishDateOvermorrow == item.jewishDate) {
+                positionOvermorrow = position
+                bindViewsHeader(
+                    context,
+                    adapterTomorrow,
+                    items,
+                    jewishDateOvermorrow,
+                    holidayOvermorrow,
+                    candlesOvermorrow,
+                    omerOvermorrow
+                )
+            }
             items.add(item)
             position++
         }
-        val count = items.size
-        if (count == 0) return
-        var positionToday = -1
-        var positionTomorrow = -1
-        var positionOvermorrow = -1
-        position = 0
-        while (position < count) {
-            item = items[position]
-            if (positionToday < 0 && jewishDateToday == item.jewishDate) {
-                positionToday = position
-            } else if (positionTomorrow < 0 && jewishDateTomorrow == item.jewishDate) {
-                positionTomorrow = position
-            } else if (positionOvermorrow < 0 && jewishDateOvermorrow == item.jewishDate) {
-                positionOvermorrow = position
-            }
-            position++
-        }
-        if (positionToday >= 0) {
-            bindViewsHeader(
-                context,
-                adapterToday,
-                items,
-                positionToday,
-                jewishDateToday,
-                holidayToday,
-                candlesToday,
-                omerToday
-            )
-        }
-        if (positionTomorrow >= 0) {
-            bindViewsHeader(
-                context,
-                adapterTomorrow,
-                items,
-                positionTomorrow,
-                jewishDateTomorrow,
-                holidayTomorrow,
-                candlesTomorrow,
-                omerTomorrow
-            )
-        }
-        if (positionOvermorrow >= 0) {
-            bindViewsHeader(
-                context,
-                adapterTomorrow,
-                items,
-                positionOvermorrow,
-                jewishDateOvermorrow,
-                holidayOvermorrow,
-                candlesOvermorrow,
-                omerOvermorrow
-            )
-        }
+        if (items.isEmpty()) return
 
         bindViews(context, list, items)
     }
@@ -164,23 +161,22 @@ open class ZmanimWidget : ZmanimAppWidget() {
         context: Context,
         adapter: ZmanimAdapter<*>,
         items: MutableList<ZmanimItem>,
-        position: Int,
         jewishDate: JewishDate,
         holiday: Int,
         candles: Int,
         omer: Int
     ) {
-        var index = position
-        val itemToday = ZmanimItem(adapter.formatDate(context, jewishDate))
-        itemToday.jewishDate = jewishDate
-        items.add(index++, itemToday)
+        ZmanimItem(adapter.formatDate(context, jewishDate)).apply {
+            this.jewishDate = jewishDate
+            items.add(this)
+        }
 
         val dayOfWeekToday = jewishDate.dayOfWeek
         val holidayTodayName = getName(context, dayOfWeekToday, holiday, candles)
         if (holidayTodayName != null) {
             ZmanimItem(holidayTodayName).apply {
                 this.jewishDate = jewishDate
-                items.add(index++, this)
+                items.add(this)
             }
         }
         if (omer >= 1) {
@@ -188,7 +184,7 @@ open class ZmanimWidget : ZmanimAppWidget() {
             if (!omerLabel.isNullOrEmpty()) {
                 ZmanimItem(omerLabel).apply {
                     this.jewishDate = jewishDate
-                    items.add(index++, this)
+                    items.add(this)
                 }
             }
         }
